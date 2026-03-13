@@ -1,0 +1,5332 @@
+{
+  "total": 300,
+  "extracted_at": "2026-03-11",
+  "sources": [
+    "sillok",
+    "encykorea",
+    "wikipedia",
+    "dreamscrape",
+    "gutenberg"
+  ],
+  "keywords": [
+    {
+      "keyword_ko": "집",
+      "keyword_en": "home",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 71,
+        "encykorea": 111,
+        "wikipedia": 40,
+        "dreamscrape": 12047,
+        "gutenberg": 162
+      },
+      "total_frequency": 12431,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...이다. 역시 그가 왔기에 부인이 이르기를, \"어제 밤 새벽녘 꿈에, 내가 신교(新敎)의 옛집에 있다가 보니, 태양(太陽)이 공중에 있었는데, 아기막동(莫同)이가【금상(今上)의 아이..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...삼은 솟대. 민속·인류 개념 개띠 12띠 중 열한 번째의 띠. 민속·인류 개념 걸립 어떤 집단에 경비를 쓸 일이 있을 때 풍물을 치고 집집마다 다니며 축원을 해주고 돈과 곡식을 구하..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...유지할 것에 동의하여야 한다. 비밀을 지켜 달라고 구체적으로 요청을 하지 않은 경우에는 소집단 구성원들은 자유롭게 그들의 경험을 소집단 밖에서 공개적으로 논의할 수 있다. 그러나 어..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "꿈",
+      "keyword_en": "dream",
+      "category": "개념",
+      "frequency": {
+        "sillok": 496,
+        "encykorea": 11,
+        "wikipedia": 29,
+        "dreamscrape": 6816,
+        "gutenberg": 3813
+      },
+      "total_frequency": 11165,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...年)만에 아들이 없으므로최씨(崔氏)와 함께낙산(洛山)의관음굴(觀音窟)에 기도했더니, 밤의 꿈에 한 승복(僧服)을 입은 중이 와서 고(告)하기를, \"반드시 귀한 아들을 낳을 것이니 마..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "꿈 꿈은 사람이 잠자는 동안에 생시처럼 여러 가지 사물을 보고 듣는 체험을 하는 정신현상이다..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "꿈(영어: Dream)은 수면 시 경험하는 일련의 영상, 소리, 생각, 감정 등의 느낌을 말..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "자동차",
+      "keyword_en": "car",
+      "category": "사물/장소",
+      "frequency": {
+        "encykorea": 2,
+        "wikipedia": 4,
+        "dreamscrape": 5505,
+        "gutenberg": 11
+      },
+      "total_frequency": 5522,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...였다. 이후 과학지식보급회(科學智識普及會) 라는 상설 조직을 통해 매년 개최된 이 행사는 자동차 퍼레이드, 라디오 강연, 과학관 단체 견학 등 과학의 중요성을 계몽하였다. 당시 조선의..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...을 쏟아붓는 설사 등이 있다. 그 밖에도 우리가 길거리에서 흔히 볼 수 있는 사람은 물론 자동차와 오토바이 등도 길에서 떠도는 고양이를 많이 해치고 있다고 한다.   습성   사회성..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'car' → 한국어 '자동차'] DreamScrape에서 5505회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "어머니",
+      "keyword_en": "mother",
+      "category": "인물",
+      "frequency": {
+        "sillok": 16,
+        "encykorea": 13,
+        "wikipedia": 7,
+        "dreamscrape": 4337,
+        "gutenberg": 924
+      },
+      "total_frequency": 5297,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...나로 하여금 이를 행하라 하느냐.\" 하니,조가 아뢰기를, \"어머니를 위하여 기년복 입는 것은《예경(禮經)》에 적혀 있사옵고, 역월지제는 행한 지 이미 오래..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...배워서 무당으로 독립하게 된다. 무당의 기능을 배우는 기간은 약 3년이고, 선생무당을 신어머니로 삼으며, 강신자가 여자일 경우는 신딸, 남자일 경우는 신아들이 되는 신계조직(神系組織)..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...치로 활용되었다.   역사 속 인물의 태몽 대표적인 예로 율곡 이이의 태몽이 있다. 그의 어머니 신사임당이 강릉 오죽헌에서 검은 용이 바다에서 솟아올라 방으로 들어오는 꿈을 꾸고 이이를..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "문",
+      "keyword_en": "door",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 206,
+        "encykorea": 67,
+        "wikipedia": 48,
+        "dreamscrape": 4742,
+        "gutenberg": 30
+      },
+      "total_frequency": 5093,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...상서(祥瑞)와 정치를 보살핀 아름다운 점을 기록하여 악사(樂詞) 3편을 지어 이를 써서 전문(箋文)에 따라 바치옵니다. 1.몽금척(夢金尺). 주상 전하께서 잠저(潛邸)에 계실 때에,..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...띠+ 소띠 : 심각한 충돌과 경쟁이 생기는 관계이다. 서로 오해와 다툼이 일어날 것이다. 문제가 발생하면 평화적 해결이 불가능한 상대이다. 되도록 관계를 피하는 것이 좋다. 범띠+범..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...눈이 빠르게 움직이는 특징을 통해 그 이름이 붙여졌고, 이 때에는 근육이 마비된다. 이 때문에 꿈의 내용대로 뇌가 활성화되어도 몸이 움직이지 않을 수 있는 것이다. 또한 REM 주기..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "친구",
+      "keyword_en": "friend",
+      "category": "인물",
+      "frequency": {
+        "sillok": 3,
+        "encykorea": 7,
+        "wikipedia": 5,
+        "dreamscrape": 4285,
+        "gutenberg": 184
+      },
+      "total_frequency": 4484,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...주(聖主)를 만나니, 오히려 늦은 것이 원망스럽도다.\" 하니, 임금이 곧 말하기를, \"옛 친구와 서로 기쁘게 노는데, 아직 초반도 안되었구나!\" 하고, 여러 신하에게 명하여 계속하게..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...뜨리면서 아주 크게 보일 것이지만 마지막 순간에 예기치 않았던 곳으로부터 또는 새로 사귄 친구들로부터 도움이 생기면서 이 해가 다 지나기 전에 해결될 것이다. ⑪ 개띠 해 : 범띠 생..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...미싱노 중에서 전기 호랑이 포켓몬이 있다.   서양 문화와 호랑이 곰돌이 푸에서 주인공의 친구인 티거가 나온다. 알라딘에서 쟈스민 공주의 애완동물로 나온다. 쿵푸팬더에서 무적의 5인방..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "학교",
+      "keyword_en": "school",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 1,
+        "encykorea": 57,
+        "wikipedia": 11,
+        "dreamscrape": 3746,
+        "gutenberg": 39
+      },
+      "total_frequency": 3854,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...것인데 이것은 부처를 모시고 같이 먹는다는 것으로서 전대부터 전해 내려온 것이었다. 왕은 학교를 독실히 숭상하였다. 일찍이 태학(太學)에 나아가 친히 석전제(釋奠祭)를 지내고, 경서(..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...경주 김유신묘 십이지 호석 인상 탁본(탑본) 다음 슬라이드 이전 슬라이드  김선풍(중앙대학교, 국문학) 민간신앙 유적 강릉 강문동 짐대백이 강원특별자치도 강릉시에 있는 소나무 장대를..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...어졌다. 골프선수 양용은은 타이거 우즈를 이겨 호랑이 사냥꾼이라고 불린다. 호랑이는 고려대학교의 상징 동물이다. 호랑이는 기아 타이거즈를 상징한다. 호랑이는 KD운송그룹의 상징이다...."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "물",
+      "keyword_en": "water",
+      "category": "자연",
+      "frequency": {
+        "sillok": 120,
+        "encykorea": 63,
+        "wikipedia": 64,
+        "dreamscrape": 3400,
+        "gutenberg": 165
+      },
+      "total_frequency": 3812,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...에 들어가지 아니할 것이오며, 각각 그곳의 실농(失農)한 민가(民家)에서 포화(布貨)와 잡물(雜物)로써 바꾸는 까닭에 민간(民間)에게 유리합니다. 과반수를 바꿈에 이르러 이것을 금하..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...이다. 희소식이 전해지면서 애정문제와 사업문제가 다시 장미 빛으로 변할 것이다. 여러 장애물이 여전히 앞길을 가로막겠지만 별 어려움 없이 극복해나갈 것이다. 대체로 그는 자기 성과에..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...을 '예지몽'이라고 한다. 일반적으로 사람만이 꿈을 꾼다고 알려졌으나 개나 고양이 등의 동물들도 수면 중에 종종 꿈을 꾼다. 보통은 깨어난 후 회상되는 회상몽을 말한다.   꿈의 신..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "아버지",
+      "keyword_en": "father",
+      "category": "인물",
+      "frequency": {
+        "sillok": 13,
+        "encykorea": 17,
+        "wikipedia": 5,
+        "dreamscrape": 2964,
+        "gutenberg": 358
+      },
+      "total_frequency": 3357,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...막살이를 한 지 한 달 남짓 하여,은보가 상서롭지 못한 꿈을 꾸고 즉시 집으로 돌아가니, 아버지가 과연 병을 얻어서 5일 만에 죽으므로, 가슴을 치고 뛰며"
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...명신인 이산해(李山海) 의 탄생담은 이와 같은 양인동몽(兩人同夢)의 이야기이다. 이산해의 아버지가 중국에 사신으로 가다가 산해관 에서 유숙할 때 꿈에 부인과 만나는 꿈을 꾸었다. 그런데..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...신화와 영웅 설화는 태몽의 원형을 잘 보여준다. 삼국사기 김유신 열전에 따르면, 김유신의 아버지 김서현이 두 개의 별이 자신에게로 떨어지는 꿈을 꾸고 김유신을 잉태했다고 기록되어 있다...."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "침대",
+      "keyword_en": "bed",
+      "category": "기타",
+      "frequency": {
+        "dreamscrape": 2708,
+        "gutenberg": 67
+      },
+      "total_frequency": 2775,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'bed' → 한국어 '침대'] DreamScrape에서 2708회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...walking about naked or falling into the water. if we lie diagonally across the bed with our feet extending beyond the edge, we may dream of standing on the brink..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "아기",
+      "keyword_en": "baby",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 1,
+        "wikipedia": 6,
+        "dreamscrape": 1932,
+        "gutenberg": 3
+      },
+      "total_frequency": 1942,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...새벽녘 꿈에, 내가 신교(新敎)의 옛집에 있다가 보니, 태양(太陽)이 공중에 있었는데, 아기막동(莫同)이가【금상(今上)의 아이 때의 휘(諱).】해 바퀴 가운데에 앉아 있었으니, 이것..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "태몽(胎夢, 영어: Conception dreams)은 아기의 임신을 전후하여 꾸는 특정한 꿈을 말하며, 대한민국의 전통적인 민간 신앙이자 고유 문화..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'baby' → 한국어 '아기'] DreamScrape에서 1932회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "길",
+      "keyword_en": "road",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 72,
+        "encykorea": 28,
+        "wikipedia": 31,
+        "dreamscrape": 1720,
+        "gutenberg": 27
+      },
+      "total_frequency": 1878,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...붙게 되었다.’ 하면서, 이에 금자를 주었던 것입니다. 하늘의 살피심이 심히 밝으셔서, 길몽(吉夢)이 금자에 맞으셨습니다. 깨끗한 사람은 늙었고 강직한 사람은 고지식하니, 덕망이..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...것이다. 충동적 행동을 피하고 보수적인 자세를 취하지 않으면 안 된다. ② 소띠 해 : 길흉이 뒤섞인 해이다. 다툼과 오해가 완고함 때문에 생긴다. 이 해에 범띠 생은 권력이 있는..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...도의 간격으로 나타나며 수 분에서 한 시간 이상 지속된다. REM 주기 지속 시간과 꿈의 길이는 밀접한 상관관계를 보인다. REM 주기 중간에 깬 경우에는 꿈을 비교적 잘 기억하지만..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "창문",
+      "keyword_en": "window",
+      "category": "기타",
+      "frequency": {
+        "dreamscrape": 1736,
+        "gutenberg": 36
+      },
+      "total_frequency": 1772,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'window' → 한국어 '창문'] DreamScrape에서 1736회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...ing. on waking he heard the clacking of the hoofs of a horse galloping past his window. if the noise of the horse’s hoofs had recalled ideas from the memory sphere of..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "머리카락",
+      "keyword_en": "hair",
+      "category": "신체/행동",
+      "frequency": {
+        "wikipedia": 2,
+        "dreamscrape": 1723,
+        "gutenberg": 30
+      },
+      "total_frequency": 1755,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...과 용에서 예언자 다니엘은 바빌로니아인들이 숭배하는 용을 본다. 다니엘은 \"피치와 지방, 머리카락으로 케이크\"를 만들고, 용은 그것들을 먹고 터져 죽는다.   이란 아지 다하카 (아베스타..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'hair' → 한국어 '머리카락'] DreamScrape에서 1723회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...approximate shape of the male sexual organ, while the fur represents the pubic hair. in the female sexual dream the tightness of the closely approximated thighs ma..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "배",
+      "keyword_en": "ship",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 64,
+        "encykorea": 39,
+        "wikipedia": 32,
+        "dreamscrape": 1328,
+        "gutenberg": 48
+      },
+      "total_frequency": 1511,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...있겠는가?광무제(光武帝)가 도참(圖讖)을 믿었는데, 사람들이 모두 비난하였고, 당(唐)나라배도(裵度)가 장차 회(淮)·채(蔡)를 칠 때에 또한 참서(讖書)가 있었으니, 제왕의 상서(..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...다. 인년생을 가리킨다. 시는 오전 3시부터 오전 5시까지, 방위는 동북동, 오행은 목에 배당되고 대응하는 서양 별자리는 수병좌이다. 원기가 왕성하며, 속임수와는 거리가 멀고 오직..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...cide)' 속에서 자신의 자각몽에 대한 경험을 다루면서, 누구나 의식적으로 꿈꾸는 법을 배울 수 있다고 주장하였다.   20세기 1913년 네덜란드 정신과 의사이자 작가인 프레드릭..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "추락",
+      "keyword_en": "fall",
+      "category": "신체/행동",
+      "frequency": {
+        "wikipedia": 10,
+        "dreamscrape": 1347,
+        "gutenberg": 101
+      },
+      "total_frequency": 1458,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...포함된다. 흉몽(凶夢): 나쁜 일이 일어날 가능성을 암시하는 부정적인 꿈. 죽음, 사고, 추락과 관련된 꿈이 대표적이다. 3. 예지몽: 특정 사건이나 미래를 미리 암시하는 꿈으로, 꿈..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'fall' → 한국어 '추락'] DreamScrape에서 973회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...bottom has nothing in common with reality....” hildebrandt then asserts that in falling asleep our whole being, with all its forms of existence, disappears “as through..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "도주",
+      "keyword_en": "running",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 1,
+        "encykorea": 2,
+        "wikipedia": 9,
+        "dreamscrape": 1418,
+        "gutenberg": 14
+      },
+      "total_frequency": 1444,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...기를 대주어 적을 물리치게 하심으로써 행려(行旅)들이 힘입게 되었습니다. 돌아오기 전에는동도주(東道主)의 높은 은혜를 입었고돌아와서는조구생(曹丘生)의 큰 덕을 받았습니다.전하께서 동해..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...의식. 예수의 최후를 기념하여 회중(會衆)이 예수의 살을 상징하는 빵과 피를 상징하는 포도주를 나누어 먹는 의식이다. 우리말샘  태종 조선시대사 인물 조선의 제3대(재위: 1400년..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...포유류, 킹코브라와 왕뱀들, 심지어는 사람도 뱀술과 자양강장식품으로 뱀을 잡아먹는다.  도주 뱀은 적의 공격을 다양한 방법으로 방어한다. 많은 종이 주위와 유사한 색을 띠어 몸을 숨..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "계단",
+      "keyword_en": "stairs",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 1,
+        "encykorea": 2,
+        "dreamscrape": 1355,
+        "gutenberg": 31
+      },
+      "total_frequency": 1389,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...요순은 어째서 어질고걸·주는 어째서 나쁜가?\" 하자, 왕이 대답하기를, \"요임금은 흙으로 계단 세 층을 만들었고, 금옥(金玉)을 멀리하고 군자를 가까이 하였으며, 그의 인자함은 하늘과..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...숲이 노을과 서로 비치었다. 죽림 속에 모우(茅宇)가 사립문이 반쯤 열린 채 있었고, 흙 계단이 거칠었는데, 닭 · 개 · 소 · 말의 자취는 없었다. 앞 내에는 오직 조각배가 있어..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'stairs' → 한국어 '계단'] DreamScrape에서 1355회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "옷",
+      "keyword_en": "clothes",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 14,
+        "encykorea": 4,
+        "wikipedia": 5,
+        "dreamscrape": 1321,
+        "gutenberg": 7
+      },
+      "total_frequency": 1351,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...한다. 인하여 노비 13구(口), 전지(田地) 1백 50결(結), 은(銀) 50냥(兩), 옷 1습(襲), 안장을 갖춘 내구마(內廐馬) 1필(匹)을 내려 주니, 이르거든 수령(受領)할..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...구설(口舌)이 생긴다. 잔치 자리에 부부가 함께 모여 앉아 있으면 이혼 한다. 부인이 비단옷을 입으면 귀한 아들을 낳는다. 관리와 대면하면 크게 길하다. 손님을 청하여 같이 술을 마..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...용은 또한 중국의 황제와 동일시되었는데, 중국 제국 후기 역사에서 황제만이 자신의 집, 옷 또는 개인 물품에 용을 사용할 수 있었다. 고고학자 저우 충파(Zhōu Chong-Fa)..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "불",
+      "keyword_en": "fire",
+      "category": "자연",
+      "frequency": {
+        "sillok": 83,
+        "encykorea": 34,
+        "wikipedia": 42,
+        "dreamscrape": 900,
+        "gutenberg": 232
+      },
+      "total_frequency": 1291,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...고, 마침내 태상왕의계책(計策)에 찬성하여심덕부(沈德符)·정몽주(鄭夢周)등 일곱 사람과 더불어공양왕(恭讓王)을 맞아서 세웠다. 문하 평리(門下評理)에 옮기고책훈(策勳)하여조선군 충의..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...고 용맹스런 행동이 때로 만용이 되는 경우도 있다. 범띠와 화합하는 띠는 말띠·개띠이며, 불화하는 띠는 잔나비띠이다.  범띠는 12띠 중 세 번째의 띠이다. 인년생을 가리킨다. 시는..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...예를 들어, 꿈에서 죽음을 경험하면 새로운 시작을 뜻한다고 해석되기도 한다. 6. 악몽: 불안감, 공포심, 스트레스 등으로 인해 나타나는 부정적인 꿈으로, 심리적 압박 상태를 반영한..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "교회",
+      "keyword_en": "church",
+      "category": "사물/장소",
+      "frequency": {
+        "encykorea": 7,
+        "wikipedia": 4,
+        "dreamscrape": 1144,
+        "gutenberg": 44
+      },
+      "total_frequency": 1199,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "길선주(吉善宙) 일제강점기 장대현교회에서 시무한 목사.  자는 윤열(潤悅), 호는 영계(靈溪). 평안남도 안주 출신. 아버지는..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...인신공양을 바쳤다고 한다. 그러다 서기 600년경, 루앙의 로마누스라는 사제가 사람들이 교회를 지으면 용으로부터 그들을 구해줄 것이라고 약속했다. 로마누스는 용을 죽였고, 잘린 용의..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'church' → 한국어 '교회'] DreamScrape에서 1144회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "개",
+      "keyword_en": "dog",
+      "category": "동물",
+      "frequency": {
+        "sillok": 60,
+        "encykorea": 88,
+        "wikipedia": 47,
+        "dreamscrape": 937,
+        "gutenberg": 33
+      },
+      "total_frequency": 1165,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...나서 간절히 청하기를, \"공은 어찌 내 말을 생각하지 않습니까?\"  가서 보니, 구름과 안개가 어두컴컴한데, 백룡과 흑룡이 한창 못 가운데서 싸우고 있었다.도조가 흑룡을 쏘니, 화살..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...는 수가 있고 용맹스런 행동이 때로 만용이 되는 경우도 있다. 범띠와 화합하는 띠는 말띠·개띠이며, 불화하는 띠는 잔나비띠이다.  범띠는 12띠 중 세 번째의 띠이다. 인년생을 가리..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...우가 있는데, 이 꿈을 '예지몽'이라고 한다. 일반적으로 사람만이 꿈을 꾼다고 알려졌으나 개나 고양이 등의 동물들도 수면 중에 종종 꿈을 꾼다. 보통은 깨어난 후 회상되는 회상몽을..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "돈",
+      "keyword_en": "money",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 17,
+        "encykorea": 8,
+        "wikipedia": 16,
+        "dreamscrape": 1100,
+        "gutenberg": 21
+      },
+      "total_frequency": 1162,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...\"고려의 운수가 이제 급박한데, 이미 도울 길이 없는지라. 하늘이태조(太祖)께 부탁하사 정돈하고 처리할새, 내 마음을 헤아려서 백성의 법을 세우시니, 아름다운 상서가 스스로 나타나서..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...도 모르므로 모험적 행동을 삼가야 한다. 큰 병이나 커다란 변화는 없겠지만 어쩔 수 없이 돈을 써야 하기 때문에 돈을 모으기는 힘들다. ④ 토끼띠 해 : 범띠생 에게는 비교적 행복한..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...태몽이 상징하는 복과 아이의 운명을 정식으로 받아들인다는 의미를 갖는다. 꿈값으로 약간의 돈이나 음식, 작은 선물 등을 주고받으며, 이는 태몽의 효력을 확실히 하는 상징적 의례이다...."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "신",
+      "keyword_en": "god",
+      "category": "인물",
+      "frequency": {
+        "sillok": 314,
+        "encykorea": 64,
+        "wikipedia": 52,
+        "dreamscrape": 250,
+        "gutenberg": 435
+      },
+      "total_frequency": 1115,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "임금이 잠저(潛邸)에 있을 때, 꿈에 신인(神人)이 금자[金尺]를 가지고 하늘에서 내려와 주면서 말하기를, \"시중(侍中)경복흥(慶..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...기를 좋아한다. 모험과 명예욕이 강해 세상을 놀라게 하는 일을 해낼 때가 많다. 지나치게 신중한 나머지 결벽증에 빠지는 수가 있고 용맹스런 행동이 때로 만용이 되는 경우도 있다. 범..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...물들도 수면 중에 종종 꿈을 꾼다. 보통은 깨어난 후 회상되는 회상몽을 말한다.   꿈의 신경학 일반적으로 동의하는 생물학적인 꿈의 정의는 없다. 일반적인 관찰에 의하면, 꿈은 렘(..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "아이",
+      "keyword_en": "child",
+      "category": "기타",
+      "frequency": {
+        "dreamscrape": 768,
+        "gutenberg": 335
+      },
+      "total_frequency": 1103,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'child' → 한국어 '아이'] DreamScrape에서 768회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...reams, a few of which i shall here report.  maury[48] relates (p. 92) that as a child he often went from his native city, meaux, to the neighbouring trilport, where..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "나무",
+      "keyword_en": "tree",
+      "category": "자연",
+      "frequency": {
+        "sillok": 11,
+        "encykorea": 10,
+        "wikipedia": 23,
+        "dreamscrape": 849,
+        "gutenberg": 192
+      },
+      "total_frequency": 1085,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...정(金井)이 있습니다. 승(僧)이 꿈에 얻어서 파 보았더니, 과연 있었습니다. 우물 가에 나무를 심어 표를 하였는데, 지금 이미 3년이 되었습니다.\" 하였다."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...(중앙대학교, 국문학) 민간신앙 유적 강릉 강문동 짐대백이 강원특별자치도 강릉시에 있는 소나무 장대를 신체로 삼은 솟대. 민속·인류 개념 개띠 12띠 중 열한 번째의 띠. 민속·인류..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...되었다가 현대어로 뱀이 되었다.   몸   몸의 모습 몸의 형태는 대단히 가늘고 길며, 나무 위에서 생활하는 것은 꼬리가 전체 길이의 약 1/3을 차지하며 땅 속에서 사는 것은 꼬리..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "음식",
+      "keyword_en": "food",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 9,
+        "encykorea": 3,
+        "wikipedia": 16,
+        "dreamscrape": 1016,
+        "gutenberg": 35
+      },
+      "total_frequency": 1079,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...임신] 밤에 내가 꿈을 꾸니 지존(至尊)을 대하여 조용하게 치도(治道)를 논하고 또 남은 음식을 내려줌을 받았으며, 한참 있다가 궐문(闕門) 밖에 나가서 준마(駿馬)를 탔는데, 이는내..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...처럼 2개의 전분 분해 유전자를 가지는데 반해, 농경인 개들은 4~8개로 증폭하여 전분질 음식만으로도 살아갈 수 있게 되었다. 가축화에 따른 놀라운 음식 적응 현상이 개의 유전체에서..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...상징하는 복과 아이의 운명을 정식으로 받아들인다는 의미를 갖는다. 꿈값으로 약간의 돈이나 음식, 작은 선물 등을 주고받으며, 이는 태몽의 효력을 확실히 하는 상징적 의례이다.   2...."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "말",
+      "keyword_en": "horse",
+      "category": "동물",
+      "frequency": {
+        "sillok": 278,
+        "encykorea": 31,
+        "wikipedia": 45,
+        "dreamscrape": 550,
+        "gutenberg": 155
+      },
+      "total_frequency": 1059,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "도조의 꿈에 어느 사람이 말하기를, \"나는 백룡(白龍)입니다. 지금 모처(某處)에 있는데, 흑룡(黑龍)이 나의 거처를..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...빠지는 수가 있고 용맹스런 행동이 때로 만용이 되는 경우도 있다. 범띠와 화합하는 띠는 말띠·개띠이며, 불화하는 띠는 잔나비띠이다.  범띠는 12띠 중 세 번째의 띠이다. 인년생을..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "꿈(영어: Dream)은 수면 시 경험하는 일련의 영상, 소리, 생각, 감정 등의 느낌을 말한다. 희망 사항, 되싶은 직업, 목표 등을 일컫는 말이기도 하다. 꿈에서 일어나는 일들은..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "죽은 사람",
+      "keyword_en": "dead",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 3,
+        "encykorea": 3,
+        "wikipedia": 1,
+        "dreamscrape": 892,
+        "gutenberg": 101
+      },
+      "total_frequency": 1000,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...전(恩典)을 거행하였으며, 충효(忠孝)와 절의가 있는 사람, 청백한 관리, 전쟁터에 나가 죽은 사람의 자손에게도 세시(歲時)마다 음식물을 지급하였다. 형벌을 남용한 관리는 종신토록 금고(禁..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...굿 몸에 내린 신을 맞아 무당이 되는 무속의례. 민간신앙 의례·행사 넋건지기굿 물에 빠져 죽은 사람의 넋을 건져내 저승으로 보내는 무속의례. 민간신앙 개념 노고당 민간에서 ‘할미당’이라 부..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...묘비가 반드시 있다. 유교 및 불교에서는 효도를 특히 중요한 윤리적 가치로 여기기 때문에 죽은 사람에 대한 기념 의식이 발달하였다. 성묘도 이 기념 의식의 하나이다. 서양에서는 유명인을 기..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "강",
+      "keyword_en": "river",
+      "category": "자연",
+      "frequency": {
+        "sillok": 74,
+        "encykorea": 57,
+        "wikipedia": 38,
+        "dreamscrape": 721,
+        "gutenberg": 17
+      },
+      "total_frequency": 907,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...\"시중(侍中)경복흥(慶復興)은 청렴하기는 하나 이미 늙었으며, 도통(都統)최영(崔瑩)은 강직하기는 하나 조금 고지식하니, 이것을 가지고"
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...임수와는 거리가 멀고 오직 정열과 정직만으로 인생을 살아간다. 솔직하면서도 낙천적 기질이 강해서 무슨 일이든 적극적으로 도전하기를 좋아한다. 모험과 명예욕이 강해 세상을 놀라게 하는..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...다음과 같다.  꿈 작업을 위한 여섯 가지 기본 힌트 모든 꿈은 보편적인 언어로 말하며 건강과 전일성에 봉사하러 온다. “나쁜 꿈”이란 없다. 다만 우리의 관심을 끌기 위하여 극적으..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "바다",
+      "keyword_en": "sea",
+      "category": "자연",
+      "frequency": {
+        "sillok": 3,
+        "encykorea": 7,
+        "wikipedia": 21,
+        "dreamscrape": 696,
+        "gutenberg": 164
+      },
+      "total_frequency": 891,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...개(賤价)가 돌아올 때에 예은(睿恩)의 우악(優渥)함을 거듭 입을 것을 기약하였겠습니까? 바다의 군사가 폭풍을 만났으나, 다행히 산동(山東)에 의지하였고, 변경의 백성이 사로잡혀서 요..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...관어 고기잡는 것이나 잡은 물고기를 보고 즐기는 민속놀이. 민속·인류 놀이 관조 강이나 바다로 거슬러 올라오는 만조(滿潮)를 구경하는 일을 지칭하는 용어. 민간신앙 의례·행사 구리..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...해석하여 개인의 내면 상태나 미래를 암시하는 것으로 간주된다. 예를 들어, 새는 자유를, 바다는 무의식을 상징하는 경우가 많다. 5. 반몽: 꿈의 내용이 현실과 반대되는 결과를 암시하..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "비행",
+      "keyword_en": "flight",
+      "category": "신체/행동",
+      "frequency": {
+        "encykorea": 2,
+        "wikipedia": 15,
+        "dreamscrape": 824,
+        "gutenberg": 50
+      },
+      "total_frequency": 891,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...전무이사, 사장을 역임했다. 1928년 조선식산은행이 설립한 조선식산조성재단 평의원, 조선비행학교 발기인, 조선박람회 경성협찬회 상담역으로 위촉되었다. 1929년 6월 조선식산은행이..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...Sandra Martina Schwab)은 \"맥캐프리의 퍼른 소설과 2002년 영화 불의 비행(Reign of Fire)을 제외하고, 용은 SF의 기술적인 세계보다는 판타지 문학의 중..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'flying' → 한국어 '비행'] DreamScrape에서 521회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "죽음",
+      "keyword_en": "dying",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 6,
+        "encykorea": 3,
+        "wikipedia": 13,
+        "dreamscrape": 468,
+        "gutenberg": 372
+      },
+      "total_frequency": 862,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...꿈에서 감응한 것으로 가탁하여 요사한 말을 거짓 꾸며, 외람되게 상소를 하였사온즉 죄가 죽음에 해당하기로 이미 삼복(三覆)하여 삼가 윤허를 받았나이다.\" 하니, 전교하기를, \"사형을..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "..., 뚜껑돌 사이에서 출토된 생활용 유물들이다. 비교적 완형에 가깝거나 복원되는 유물이다. 죽음에 따른 제사 향연과 관련된 제의용 유물은 제의에 관련된 유물을 일부러 깨서 주위에 뿌린..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...등장하는 꿈이 포함된다. 흉몽(凶夢): 나쁜 일이 일어날 가능성을 암시하는 부정적인 꿈. 죽음, 사고, 추락과 관련된 꿈이 대표적이다. 3. 예지몽: 특정 사건이나 미래를 미리 암시하..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "병원",
+      "keyword_en": "hospital",
+      "category": "사물/장소",
+      "frequency": {
+        "encykorea": 3,
+        "wikipedia": 6,
+        "dreamscrape": 774,
+        "gutenberg": 12
+      },
+      "total_frequency": 795,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...시위와 함흥헌병대 의거를 주도한 개신교인 · 독립운동가. 의약학 단체 차의과학대학교 강남차병원 서울특별시 강남구 역삼동에 위치한 여성전문 종합병원. 다음 슬라이드 이전 슬라이드"
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...점액층(영어: mucus layer)을 비롯한, 피부와 비늘이 평상적인 방어체계들이다. 병원균(영어: pathogen)들이 이러한 방어체계를 뚫고 침투하면, 물고기들은 , 감염된 곳..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'hospital' → 한국어 '병원'] DreamScrape에서 774회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "수영",
+      "keyword_en": "swimming",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 1,
+        "encykorea": 2,
+        "wikipedia": 12,
+        "dreamscrape": 741,
+        "gutenberg": 6
+      },
+      "total_frequency": 762,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...로 정하지 못하도록 하는 금령을 되풀이하여 일렀다. 제도(諸道)에 명을 내려, 감영·병영·수영의 영장(營將) 집에 있는 군관을 조사해 내서 조정의 조처를 기다리게 하였다. 만일 사실대..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...포로 이전하였다. 임진왜란때에는 전략적 요충지로 인식되어 이순신(李舜臣)이 다시 이곳에 우수영(右水營)을 설치하였고 그 때 지금의 성을 축조하였다고 한다. 선조 34년(1601)에 체..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...때문에 매끄러운 유리 위는 기어갈 수 없다. 뱀은 또한 전형적인 사행운동인 물결운동으로 수영도 잘할 수 있다. 특히 바다뱀은 수중생활에 맞게 진화하여, 수영을 잘할 수 있는 구조를..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "총",
+      "keyword_en": "gun",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 29,
+        "encykorea": 32,
+        "wikipedia": 21,
+        "dreamscrape": 677,
+        "gutenberg": 1
+      },
+      "total_frequency": 760,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "전 중군 도총제(中軍都摠制)유습(柳濕)이 죽었다.습(濕)은고흥현(高興縣)사람인데고려(高麗)시중(侍中)탁..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...장의 매장지에서 발견된 것들로 주인 무덤 주위에 잘 묻혀 있었다. 비슷한 시기 고구려 각저총(角抵塚) 의 진돗개를 닮은 누렁이나 집안 장천 1호분(集安 長川 一號墳) 의 삽살개를 닮..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "뱀(영어: snake)은 뱀아목에 속하는 파충류의 총칭으로 다리가 퇴화한 것이 특징이다. 거의 대부분 전체 길이가 1~2m이지만 큰 것은 10..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "태양",
+      "keyword_en": "sun",
+      "category": "자연",
+      "frequency": {
+        "sillok": 3,
+        "encykorea": 5,
+        "wikipedia": 8,
+        "dreamscrape": 270,
+        "gutenberg": 458
+      },
+      "total_frequency": 744,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...기에 부인이 이르기를, \"어제 밤 새벽녘 꿈에, 내가 신교(新敎)의 옛집에 있다가 보니, 태양(太陽)이 공중에 있었는데, 아기막동(莫同)이가【금상(今上)의 아이 때의 휘(諱).】해 바..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...있는 물방울이 햇빛을 받아 나타나는, 반원 모양의 일곱 빛깔의 줄. 흔히 비가 그친 뒤 태양의 반대쪽에서 나타난다. 보통 바깥쪽에서부터 빨강, 주황, 노랑, 초록, 파랑, 남, 보라..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...\"였는데, 다섯 개의 머리를 가진 뱀으로, 가장 오래된 사후세계의 서인 암두아트에 따르면 태양신 라의 시신 주위를 보호적으로 휘감고 있었다고 한다. \"진정한\" 우로보로스의 가장 초기에..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "의사",
+      "keyword_en": "doctor",
+      "category": "인물",
+      "frequency": {
+        "sillok": 3,
+        "encykorea": 9,
+        "wikipedia": 10,
+        "dreamscrape": 701,
+        "gutenberg": 19
+      },
+      "total_frequency": 742,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...기사년 겨울에창(昌)이친조(親朝)하기를 청하니, 예부(禮部)에서 성지(聖旨)를 받들어 도평의사사(都評議使司)에 붙여서이성(異姓)이 왕이 된 것을 책(責)하였는데,창(昌)의 외조(外祖)..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...때문에 성격차이를 해소시킬 수 없다. 범띠+ 닭띠 : 어느 정도는 서로 유보자세를 취하며 의사소통에는 문제가 있다. 서로 성질을 돋우기 때문에 결국 무관심이 상책이며, 잘 해야 냉정한..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...기술로 활용될 수 있는 방법을 지적해 왔다. 자각몽이라는 용어는 네덜란드 작가이자 정신과 의사인 프레데릭 반 이든(Frederik van Eeden)이 1913년에 쓴 논문 A Stu..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "먹는",
+      "keyword_en": "eating",
+      "category": "기타",
+      "frequency": {
+        "dreamscrape": 723,
+        "gutenberg": 11
+      },
+      "total_frequency": 734,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'eating' → 한국어 '먹는'] DreamScrape에서 723회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...and as far as practicable the sexual presentation complex is transposed to the eating complex. of articles of dress the woman’s hat may frequently be definitely inte..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "고양이",
+      "keyword_en": "cat",
+      "category": "동물",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 15,
+        "dreamscrape": 691,
+        "gutenberg": 5
+      },
+      "total_frequency": 712,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...입을 크게 벌리고 울면 관직에 오른다. 품속으로 제비 가 날아들면 아들을 낳는다. 쥐 가 고양이 에게 잡아먹히면 돈 을 번다. 돼지 를 보면 먹을 것이 생긴다. ⑦ 식물에 관한 해몽 :..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...있는데, 이 꿈을 '예지몽'이라고 한다. 일반적으로 사람만이 꿈을 꾼다고 알려졌으나 개나 고양이 등의 동물들도 수면 중에 종종 꿈을 꾼다. 보통은 깨어난 후 회상되는 회상몽을 말한다...."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'cat' → 한국어 '고양이'] DreamScrape에서 691회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "눈",
+      "keyword_en": "snow",
+      "category": "자연",
+      "frequency": {
+        "sillok": 31,
+        "encykorea": 12,
+        "wikipedia": 31,
+        "dreamscrape": 621,
+        "gutenberg": 7
+      },
+      "total_frequency": 702,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...홀연히 베개 위에 꿈을 처음 깨니 이미항하사겁(恒河沙刼)속을 지내었구나. 유리(瑠璃)로 눈을 가리고"
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...나 집안 장천 1호분(集安 長川 一號墳) 의 삽살개를 닮은 2마리 개들은 고분 지킴이로서 눈빛도 형형하게 아직도 살아 있는듯 그려져 있다. 역사 시대로 들어오면서 중국이나 우리나라에..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...한다. 이를 통해 꿈 자체는 기억되기 위한 것이 아님을 짐작할 수 있다. REM 주기는 눈이 빠르게 움직이는 특징을 통해 그 이름이 붙여졌고, 이 때에는 근육이 마비된다. 이 때문..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "잠자는",
+      "keyword_en": "sleeping",
+      "category": "기타",
+      "frequency": {
+        "dreamscrape": 616,
+        "gutenberg": 67
+      },
+      "total_frequency": 683,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'sleeping' → 한국어 '잠자는'] DreamScrape에서 616회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...f such nature, ranging from those that are unavoidable, being brought on by the sleeping state or at least occasionally induced by it, to the accidental waking stimuli..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "호수",
+      "keyword_en": "lake",
+      "category": "자연",
+      "frequency": {
+        "wikipedia": 8,
+        "dreamscrape": 636,
+        "gutenberg": 18
+      },
+      "total_frequency": 662,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...삼킨다.   생활   사는 곳 뱀은 전 세계 거의 대부분의 곳에서 발견되며 사막·숲·대양·호수·개울 등지에 서식한다. 보통 땅 위에서 생활하고, 몇몇 종만 땅 속에서 산다. 물 속에서..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'lake' → 한국어 '호수'] DreamScrape에서 636회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...a quarter years old, is equally straightforward. the little one had crossed the lake for the first time, and the trip had passed too quickly for her. she did not wa..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "금",
+      "keyword_en": "gold",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 247,
+        "encykorea": 36,
+        "wikipedia": 39,
+        "dreamscrape": 284,
+        "gutenberg": 26
+      },
+      "total_frequency": 632,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "도조의 꿈에 어느 사람이 말하기를, \"나는 백룡(白龍)입니다. 지금 모처(某處)에 있는데, 흑룡(黑龍)이 나의 거처를 빼앗으려고 하니, 공(公)은 구원해 주..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...산다. ① 쥐띠 해 : 범띠 생에게는 그다지 행운의 해가 아니다. 사업이 힘들고 심한 자금부족을 느낄 것이다. 신중과 끈기의 자세를 견지한다면 그 보답이 있을 것이다. 충동적 행동..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...로 다가온다. 이 \"아하\" 체험은 기억 작용이며, 꿈 작업에 있어 유일하게 신뢰할 만한 시금석이 된다. 한 가지 의미만을 갖는 꿈이란 없다. 모든 꿈과 꿈의 심상(이미지)은 \"중복..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "비",
+      "keyword_en": "rain",
+      "category": "자연",
+      "frequency": {
+        "sillok": 191,
+        "encykorea": 57,
+        "wikipedia": 51,
+        "dreamscrape": 306,
+        "gutenberg": 19
+      },
+      "total_frequency": 624,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...)는 강직한 명성은 있으나 고지식하다.’ 하고는, ‘전하(殿下)는 자질이 문무(文武)를 겸비했으며 덕망도 있고 식견도 있으니, 백성의 희망이 붙게 되었다.’ 하면서, 이에 금자를 주..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...때로 만용이 되는 경우도 있다. 범띠와 화합하는 띠는 말띠·개띠이며, 불화하는 띠는 잔나비띠이다.  범띠는 12띠 중 세 번째의 띠이다. 인년생을 가리킨다. 시는 오전 3시부터 오..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...지속 시간과 꿈의 길이는 밀접한 상관관계를 보인다. REM 주기 중간에 깬 경우에는 꿈을 비교적 잘 기억하지만 REM 주기가 끝난 이후에는 8분에서 수 초 만에 꿈을 기억하지 못하기..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "산",
+      "keyword_en": "mountain",
+      "category": "자연",
+      "frequency": {
+        "sillok": 77,
+        "encykorea": 57,
+        "wikipedia": 46,
+        "dreamscrape": 404,
+        "gutenberg": 22
+      },
+      "total_frequency": 606,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "이곳에 거주한 지 수년(數年)만에 아들이 없으므로최씨(崔氏)와 함께낙산(洛山)의관음굴(觀音窟)에 기도했더니, 밤의 꿈에 한 승복(僧服)을 입은 중이 와서 고(告..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...애정과 사업에 있어서 매우 협력적인 관계이다. 매년 범띠 생은 다음과 같은 운세 속에서 산다. ① 쥐띠 해 : 범띠 생에게는 그다지 행운의 해가 아니다. 사업이 힘들고 심한 자금부..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...알려진 꿈풀이의 예이다. 과학적인 근거는 없지만 돼지꿈을 꾸거나 조상꿈을 꾸고서 복권을 산다거나 하는 일은 현대에도 일어나고 있다.  높은 곳에서 떨어지는 꿈은 키가 클 꿈이다...."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "물고기",
+      "keyword_en": "fish",
+      "category": "동물",
+      "frequency": {
+        "encykorea": 4,
+        "wikipedia": 14,
+        "dreamscrape": 518,
+        "gutenberg": 54
+      },
+      "total_frequency": 590,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...주위를 돌면서 노래와 더불어 노는 소년놀이. 민속·인류 놀이 관어 고기잡는 것이나 잡은 물고기를 보고 즐기는 민속놀이. 민속·인류 놀이 관조 강이나 바다로 거슬러 올라오는 만조(滿潮)..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...끼리 알아서 살아갔다. 그 때문에 돼지섬에 사는 돼지들은 수영을 매우 잘 하며 가끔 작은 물고기를 잡아먹기도 한다.   품종 전 세계에서 사육되고 있는 돼지의 품종은 약 1,000종에..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'fish' → 한국어 '물고기'] DreamScrape에서 518회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "신발",
+      "keyword_en": "shoes",
+      "category": "사물/장소",
+      "frequency": {
+        "wikipedia": 3,
+        "dreamscrape": 562,
+        "gutenberg": 2
+      },
+      "total_frequency": 567,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...할 때에도 꿈꾼 사람이 쉽게 알아듣고 내면화할 수 있게 될 것이다. 이것은 또한 \"이웃의 신발을 신고 한 마일(오리길)을 걸어가 보는 심오한 심리-영성적 단련의 길이 될 것이다. 모든..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'shoes' → 한국어 '신발'] DreamScrape에서 562회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...confronted me in the ante-room and observed: “you might as well have wiped your shoes to-day, doctor, before you came into the room. the red carpet is all dirty agai..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "결혼",
+      "keyword_en": "wedding",
+      "category": "신체/행동",
+      "frequency": {
+        "encykorea": 3,
+        "wikipedia": 3,
+        "dreamscrape": 537,
+        "gutenberg": 8
+      },
+      "total_frequency": 551,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...다. 관계를 피하는 것이 좋다. 다툼과 적대 행위가 그치지 않을 것이다. 범띠+ 말띠 : 결혼상대나 사업상대로 대단히 좋은 관계이다. 상호 신뢰와 상호이해 속에서 어려움이 없을 것이다..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...용에게 삼켜진 후 용의 뱃속에서 용을 죽인다. 중국 왕은 로스탐에게 보상으로 자신의 딸을 결혼시킨다.   동아시아   중국  \"용\"이라는 단어는 중국 신화의 전설의 생물인 룽 (번체..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'wedding' → 한국어 '결혼'] DreamScrape에서 537회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "피",
+      "keyword_en": "blood",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 43,
+        "encykorea": 19,
+        "wikipedia": 37,
+        "dreamscrape": 387,
+        "gutenberg": 43
+      },
+      "total_frequency": 529,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...있으니, 백성의 희망이 붙게 되었다.’ 하면서, 이에 금자를 주었던 것입니다. 하늘의 살피심이 심히 밝으셔서, 길몽(吉夢)이 금자에 맞으셨습니다. 깨끗한 사람은 늙었고 강직한 사람..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...다툼이 일어날 것이다. 문제가 발생하면 평화적 해결이 불가능한 상대이다. 되도록 관계를 피하는 것이 좋다. 범띠+범띠 : 그저 그런 관계까지만 가능하다. 사소한 적대감 때문에 서로..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...M) 수면을 정의하고 다음과 같은 실험 결과를 내놓았다. REM 수면에서 깨어난 74%의 피실험자가 꿈을 기억해 낸 반면 NREM 수면에서 깨어난(REM awakening) 피실험자..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "다리",
+      "keyword_en": "bridge",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 15,
+        "encykorea": 2,
+        "wikipedia": 16,
+        "dreamscrape": 464,
+        "gutenberg": 15
+      },
+      "total_frequency": 512,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...를 잃지 않게 되는 것이니,선유(先儒)의 이른바 ‘도리가 아닌 것이라 하면 어찌 3년을 기다리겠는가.’ 한 것이 이를 말한 것입니다. 사특한 일을 따르고 간특한 일을 답습하여 구차하게..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...유물에 따라 일정한 경향성이 있다. 무기류인 간돌검과 비파형동검은 동일하게 주검의 좌우나 다리 부근에서 검끝이 다리 쪽을 향한다. 돌화살촉은 배 부근에서 흩어진 채 발견되기도 하지만,..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...래를 예지한다는 과학적 근거는 없다.   1. 심리학적 해석 심리학적으로 태몽은 아이를 기다리는 간절함, 건강한 아이를 낳고 싶은 소망, 혹은 아이의 미래에 대한 기대감이 상징적인 형..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "울음",
+      "keyword_en": "crying",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 1,
+        "wikipedia": 2,
+        "dreamscrape": 504,
+        "gutenberg": 4
+      },
+      "total_frequency": 511,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "한 언덕의가성(佳城)으로 나아가시니, 궁위(宮闈)는 새벽빛 속에 고요한데,빈어(嬪御)의 울음은 천둥소리 같습니다. 다만 우리 주상 전하께서는 자안(慈顔)의 영원히 떠나심을 슬퍼하고,..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...자신보다 높은 서열의 고양이의 식사 순서를 지키는 등 서열 의식이 갖춰져 있다. 고양이 울음소리의 사회적 역할은 침입자에 대한 것과 나머지 세 가지 소리의 종류에 따라 다르다. 코로..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'crying' → 한국어 '울음'] DreamScrape에서 504회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "하늘",
+      "keyword_en": "sky",
+      "category": "자연",
+      "frequency": {
+        "sillok": 72,
+        "encykorea": 4,
+        "wikipedia": 12,
+        "dreamscrape": 394,
+        "gutenberg": 22
+      },
+      "total_frequency": 504,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "임금이 잠저(潛邸)에 있을 때, 꿈에 신인(神人)이 금자[金尺]를 가지고 하늘에서 내려와 주면서 말하기를, \"시중(侍中)경복흥(慶復興)은 청렴하기는 하나 이미 늙었으며..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...면 ㆍ는 모음의 기본자인 ‘ㆍ, ㅡ, ㅣ’ 가운데 첫 번째 글자로 “그 모양이 둥근 것은 하늘을 본뜬 것[形之圓, 象乎天地]”이다. 또한 ㆍ의 음가에 대해서는 혀를 오그라지게 해서[舌..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...준다. 이처럼 태몽 설화는 태어날 인물의 비범함과 신성성을 강조하고, 그의 통치나 업적에 하늘의 뜻이 담겨 있다는 정당성을 부여하는 서사적 장치로 활용되었다.   역사 속 인물의 태몽..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "벌거벗은",
+      "keyword_en": "naked",
+      "category": "신체/행동",
+      "frequency": {
+        "dreamscrape": 468,
+        "gutenberg": 17
+      },
+      "total_frequency": 485,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'naked' → 한국어 '벌거벗은'] DreamScrape에서 468회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...n one of our blankets slips off at night we may dream that we are walking about naked or falling into the water. if we lie diagonally across the bed with our feet ex..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "성",
+      "keyword_en": "castle",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 225,
+        "encykorea": 64,
+        "wikipedia": 44,
+        "dreamscrape": 127,
+        "gutenberg": 6
+      },
+      "total_frequency": 466,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...이 뭇 새들보다, 신령스런 지초(芝草)가 보통 풀보다 그 남[生]이 반드시 다르게 되니, 성인(聖人)이 일어날 적에 영이(靈異)한 상서(祥瑞)가 먼저 감응(感應)하게 되는 것은 또한..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...까지, 방위는 동북동, 오행은 목에 배당되고 대응하는 서양 별자리는 수병좌이다. 원기가 왕성하며, 속임수와는 거리가 멀고 오직 정열과 정직만으로 인생을 살아간다. 솔직하면서도 낙천적..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...awakening) 피실험자 중에서는 9%만이 꿈을 기억하였다. REM 수면과 꿈과의 연관성은 그 밖의 많은 연구를 통해 입증되고 있다. REM awakening에서 80%가 꿈을..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "이빨",
+      "keyword_en": "tooth",
+      "category": "신체/행동",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 6,
+        "dreamscrape": 397,
+        "gutenberg": 61
+      },
+      "total_frequency": 465,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...특이한 사례로 남강댐 지역 돌널무덤에서는 어린아이뼈와 목이 없는 사람뼈도 확인되었으며, 이빨을 빼서 피장자 입에 넣은 복상발치(服喪拔齒) 흔적 등 다양한 풍습이 발견되었다. 중국 동..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...꼬리는 짧고 대개 말려 있다. 코는 넓은 판처럼 생겼고, 가운데에 콧구멍이 두 개 있다. 이빨은 모두 33~44개로 이 중 8개는 송곳니로, 다 자란 수퇘지의 경우는 날카로운 엄니로..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'teeth' → 한국어 '이빨'] DreamScrape에서 305회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "게",
+      "keyword_en": "crab",
+      "category": "동물",
+      "frequency": {
+        "sillok": 349,
+        "encykorea": 48,
+        "wikipedia": 41,
+        "dreamscrape": 10,
+        "gutenberg": 1
+      },
+      "total_frequency": 449,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...운 봉(鳳)이 뭇 새들보다, 신령스런 지초(芝草)가 보통 풀보다 그 남[生]이 반드시 다르게 되니, 성인(聖人)이 일어날 적에 영이(靈異)한 상서(祥瑞)가 먼저 감응(感應)하게 되는..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...질이 강해서 무슨 일이든 적극적으로 도전하기를 좋아한다. 모험과 명예욕이 강해 세상을 놀라게 하는 일을 해낼 때가 많다. 지나치게 신중한 나머지 결벽증에 빠지는 수가 있고 용맹스런..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...이를 통해 꿈 자체는 기억되기 위한 것이 아님을 짐작할 수 있다. REM 주기는 눈이 빠르게 움직이는 특징을 통해 그 이름이 붙여졌고, 이 때에는 근육이 마비된다. 이 때문에 꿈의..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "왕",
+      "keyword_en": "king",
+      "category": "인물",
+      "frequency": {
+        "sillok": 140,
+        "encykorea": 25,
+        "wikipedia": 20,
+        "dreamscrape": 195,
+        "gutenberg": 54
+      },
+      "total_frequency": 434,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...(靈異)한 상서(祥瑞)가 먼저 감응(感應)하게 되는 것은 또한 이치의 필연적인 것입니다.무왕(武王)이주(紂)를 정벌할 때에 ‘짐(朕)의 꿈이 짐(朕)의 점[卜]과 합하여 좋은 상서(..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...시까지, 방위는 동북동, 오행은 목에 배당되고 대응하는 서양 별자리는 수병좌이다. 원기가 왕성하며, 속임수와는 거리가 멀고 오직 정열과 정직만으로 인생을 살아간다. 솔직하면서도 낙천..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...것이 길몽임을 알고 보희에게서 그 꿈을 비단치마를 주고 샀다고 한다. 그 후에 문희는 무열왕 김춘추의 부인이 되었다는 이야기이다. 다음은 한국에서 전통적으로 알려진 꿈풀이의 예이다...."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "새",
+      "keyword_en": "bird",
+      "category": "동물",
+      "frequency": {
+        "sillok": 47,
+        "encykorea": 21,
+        "wikipedia": 34,
+        "dreamscrape": 293,
+        "gutenberg": 38
+      },
+      "total_frequency": 433,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...침이 되기 전에 대의(大義)를 바루어야 될 것입니다. 그러하오나, 상서로운 봉(鳳)이 뭇 새들보다, 신령스런 지초(芝草)가 보통 풀보다 그 남[生]이 반드시 다르게 되니, 성인(聖人..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...곤경에 빠뜨리면서 아주 크게 보일 것이지만 마지막 순간에 예기치 않았던 곳으로부터 또는 새로 사귄 친구들로부터 도움이 생기면서 이 해가 다 지나기 전에 해결될 것이다. ⑪ 개띠 해..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...꿈은 무의식의 반영이며 무의식이 원하는 바가 꿈에 나타난다고 하는 기존의 관점에 도전하는 새로운 이론을 제시하였다. Activation synthesis theory는 연수로부터 오..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "땅",
+      "keyword_en": "earth",
+      "category": "자연",
+      "frequency": {
+        "sillok": 68,
+        "encykorea": 5,
+        "wikipedia": 15,
+        "dreamscrape": 182,
+        "gutenberg": 159
+      },
+      "total_frequency": 429,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...에 한 승복(僧服)을 입은 중이 와서 고(告)하기를, \"반드시 귀한 아들을 낳을 것이니 마땅히 이름은선래(善來)라고 하십시오\""
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...다. 옛날에 유생 세 사람이 과거 를 보러 가다가 각기 꿈을 꾸었다. 한 사람은 거울 을 땅에 떨어뜨렸고, 한 사람은 액을 막으려고 문 위에 걸어두는 쑥 을 보았으며, 다른 한 사람..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...대단히 가늘고 길며, 나무 위에서 생활하는 것은 꼬리가 전체 길이의 약 1/3을 차지하며 땅 속에서 사는 것은 꼬리가 짧아 몸길이의 1/10 정도를 차지한다. 머리부분은 크고 목부분..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "무의식",
+      "keyword_en": "unconscious",
+      "category": "개념",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 16,
+        "dreamscrape": 60,
+        "gutenberg": 347
+      },
+      "total_frequency": 424,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...해 꿈꾼 사람의 의식을 파악할 수 있다고 보았다. 반면, 융은 현실의 체험과 관계가 없는 무의식의 원형들도 꿈으로 나타난다고 했고, 꿈의 상징적 의미를 이해하기 위해서는 꿈꾼 사람의 연..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...가설 1976년 Allan Hobson과 Robert McCarley는 프로이드의 꿈은 무의식의 반영이며 무의식이 원하는 바가 꿈에 나타난다고 하는 기존의 관점에 도전하는 새로운 이론..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'unconscious' → 한국어 '무의식'] DreamScrape에서 60회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "칼",
+      "keyword_en": "sword",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 6,
+        "encykorea": 5,
+        "wikipedia": 17,
+        "dreamscrape": 339,
+        "gutenberg": 41
+      },
+      "total_frequency": 408,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...맑은 가을 여관에서 또 봄을 만났는데, 경화(京華)로 머리를 돌리니 자주 꿈에 들어온다. 칼과 창에 문(門)이 깊었으니 번부(藩府)가 고요하고, 피리와 노래소리 드높으니 비단자리 새..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...혈통 분화된 다섯 계통의 개들이 있었다. 고대 개 유전체 분석에 의하면, 카레리아, 바이칼, 레반트, 고대 아메리카 개, 뉴기니아 싱잉독은 이후 광범위한 인구 이동에 따라 섞이면서..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...게 된다. 방법은 참여하는 사람의 창의력에 따라 그 어떠한 방법이든 가능하다. 꿈 작업은 칼 융에 영향을 받은 제레미 테일러 등에 제안되었고 그의 꿈 작업의 방법을 소개하자면 꿈꾼(..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "소",
+      "keyword_en": "ox",
+      "category": "동물",
+      "frequency": {
+        "sillok": 174,
+        "encykorea": 52,
+        "wikipedia": 43,
+        "dreamscrape": 104,
+        "gutenberg": 33
+      },
+      "total_frequency": 406,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...하였다. 밤에 임금이 꿈에 시(詩)를 지었는데, 그 아래 연귀(聯句)는 이러 하였다. \"북소리와 종소리가 울리어 중외(中外)에 통하니, 정히 삼한(三韓) 만세(萬世)의 기지(基地)여..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...전혀 고려하지 않을 것이다. 냉정을 유지하면 서로 조심하는 관계는 될 수 있다. 범띠+ 소띠 : 심각한 충돌과 경쟁이 생기는 관계이다. 서로 오해와 다툼이 일어날 것이다. 문제가..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "꿈(영어: Dream)은 수면 시 경험하는 일련의 영상, 소리, 생각, 감정 등의 느낌을 말한다. 희망 사항, 되싶은 직업, 목표 등을 일컫는 말이기..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "웃음",
+      "keyword_en": "laughing",
+      "category": "기타",
+      "frequency": {
+        "dreamscrape": 386,
+        "gutenberg": 9
+      },
+      "total_frequency": 395,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'laughing' → 한국어 '웃음'] DreamScrape에서 386회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...ment of emotion.  i. _the dreamer sees three lions in a desert, one of which is laughing, but she is not afraid of them. then, however, she must have fled from them, fo..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "적",
+      "keyword_en": "enemy",
+      "category": "인물",
+      "frequency": {
+        "sillok": 110,
+        "encykorea": 55,
+        "wikipedia": 44,
+        "dreamscrape": 168,
+        "gutenberg": 13
+      },
+      "total_frequency": 390,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...스런 지초(芝草)가 보통 풀보다 그 남[生]이 반드시 다르게 되니, 성인(聖人)이 일어날 적에 영이(靈異)한 상서(祥瑞)가 먼저 감응(感應)하게 되는 것은 또한 이치의 필연적인 것입..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...성하며, 속임수와는 거리가 멀고 오직 정열과 정직만으로 인생을 살아간다. 솔직하면서도 낙천적 기질이 강해서 무슨 일이든 적극적으로 도전하기를 좋아한다. 모험과 명예욕이 강해 세상을..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...꿈을 꾸는 이가 제어하기 어렵다. 꿈이라는 사실도 인지하지 못한다. 때로는 수면 중에 의식적으로 이들이 꿈이라는 것을 의식하며, 꿈에서의 상황을 임의로 바꿀 수 있기도 한다. 이를..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "추적",
+      "keyword_en": "chasing",
+      "category": "기타",
+      "frequency": {
+        "dreamscrape": 389,
+        "gutenberg": 1
+      },
+      "total_frequency": 390,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'chase' → 한국어 '추적'] DreamScrape에서 145회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...in the waking mental activity. thus volkelt[72] says: “in the dream, the ideas chase and hunt each other on the strength of accidental similarities and barely perce..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "용",
+      "keyword_en": "dragon",
+      "category": "동물",
+      "frequency": {
+        "sillok": 105,
+        "encykorea": 96,
+        "wikipedia": 48,
+        "dreamscrape": 55,
+        "gutenberg": 82
+      },
+      "total_frequency": 386,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "편전(便殿)에 좌기(坐起)하여이천우(李天祐)·김한로(金漢老)·이응(李膺)·황희(黃喜)·조용(趙庸)·김과(金科)등을 불러 이르기를, \"옛적에 진 경공(晉景公)이조동(趙同)과조괄(趙括..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...을 놀라게 하는 일을 해낼 때가 많다. 지나치게 신중한 나머지 결벽증에 빠지는 수가 있고 용맹스런 행동이 때로 만용이 되는 경우도 있다. 범띠와 화합하는 띠는 말띠·개띠이며, 불화하..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...움직이는 특징을 통해 그 이름이 붙여졌고, 이 때에는 근육이 마비된다. 이 때문에 꿈의 내용대로 뇌가 활성화되어도 몸이 움직이지 않을 수 있는 것이다. 또한 REM 주기는 남성의 수..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "열쇠",
+      "keyword_en": "key",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 1,
+        "dreamscrape": 346,
+        "gutenberg": 30
+      },
+      "total_frequency": 377,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...년 동안을 병고(病苦)에 시달리셨으나, 끝내 약이(藥餌)의 보람이 없었다. 금등(金縢)의 열쇠를 열어서 오직 복서(卜筮)의 조짐에 해로움이 없기를 바랐으나,옥궤(玉几)에서 유명(遺命)..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'key' → 한국어 '열쇠'] DreamScrape에서 346회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...he dream and the psychosis. (my own investigations have taught me that here the key to a psychological theory of the dream and of the psychosis is to be found.)  “..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "별",
+      "keyword_en": "star",
+      "category": "자연",
+      "frequency": {
+        "sillok": 46,
+        "encykorea": 37,
+        "wikipedia": 34,
+        "dreamscrape": 201,
+        "gutenberg": 31
+      },
+      "total_frequency": 349,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...을 벼슬시켜 줄 것을 청하였다. 깨어 나서 이상하게 여기어탁에게고흥백(高興伯)을 주고, 특별히습을 제수하여 과의 상장군(果毅上將軍)을 삼았다. 또태종(太宗)을 섬기어 원종 공신(元從..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...시는 오전 3시부터 오전 5시까지, 방위는 동북동, 오행은 목에 배당되고 대응하는 서양 별자리는 수병좌이다. 원기가 왕성하며, 속임수와는 거리가 멀고 오직 정열과 정직만으로 인생을..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...m work)  제레미 테일러 등에 의해서 제시된 꿈 작업은 기존의 꿈 분석등의 방법과 차별된다. 이는 그룹 작업으로 이루어지며 주로 한 명의 리더가 이 그룹을 이끌게 된다. 방법은..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "상징",
+      "keyword_en": "symbol",
+      "category": "개념",
+      "frequency": {
+        "encykorea": 9,
+        "wikipedia": 23,
+        "dreamscrape": 56,
+        "gutenberg": 261
+      },
+      "total_frequency": 349,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...지 않으면 안 될 것이다.  띠 민속·인류 개념 사람이 태어난 해의 지지를 동물 이름으로 상징하여 이르는 말을 가리키는 민속용어. 입춘 민속·인류 개념 1년을 24개로 구분한 24절기..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "꿈풀이 또는 해몽(解夢)은 사람들이 꿈에서 본 장면이나 상징물을 해석하여 그 의미를 이해하고자 하는 과정이다. 이는 고대부터 다양한 문화권에서 발전해..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'symbol' → 한국어 '상징'] DreamScrape에서 56회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "뱀",
+      "keyword_en": "snake",
+      "category": "동물",
+      "frequency": {
+        "sillok": 1,
+        "encykorea": 4,
+        "wikipedia": 18,
+        "dreamscrape": 226,
+        "gutenberg": 93
+      },
+      "total_frequency": 342,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...내신(內臣) 등을 보내어 살펴보게 하였는데, 구릉(舊陵)의 구덩이에 물이 스며들고 벌레와 뱀의 자취가 있었으며, 또 더러 나무와 돌을 뒤섞어 쌓은 것도 있었다. 왕이 뭇 신하들이 큰..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...성격 차는 극복될 것이다. 대체로 둘 사이 만남은 성공적인 관계라 할 수 있다. 범띠+ 뱀띠 : 서로 의심이 많을 관계이다. 서로 무관심하고 비우호적인 관계이다. 관계를 피하는 것..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...)으로 해석할 수 있다. 또한, 칼 융의 분석심리학적 관점에서 태몽에 자주 등장하는 용, 뱀, 해, 물 등은 인류 보편적인 생명, 창조, 힘 등을 상징하는 원형이며, 임신이라는 경험..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "해",
+      "keyword_en": "",
+      "category": "자연",
+      "frequency": {
+        "sillok": 217,
+        "encykorea": 66,
+        "wikipedia": 54
+      },
+      "total_frequency": 337,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...지금 모처(某處)에 있는데, 흑룡(黑龍)이 나의 거처를 빼앗으려고 하니, 공(公)은 구원해 주십시오.\" 하였다.도조가 꿈을 깨고 난 후에 보통으로 여기고 이상히 생각하지 않았더니,..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...수와는 거리가 멀고 오직 정열과 정직만으로 인생을 살아간다. 솔직하면서도 낙천적 기질이 강해서 무슨 일이든 적극적으로 도전하기를 좋아한다. 모험과 명예욕이 강해 세상을 놀라게 하는..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...다음과 같은 실험 결과를 내놓았다. REM 수면에서 깨어난 74%의 피실험자가 꿈을 기억해 낸 반면 NREM 수면에서 깨어난(REM awakening) 피실험자 중에서는 9%만이..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "반지",
+      "keyword_en": "ring",
+      "category": "사물/장소",
+      "frequency": {
+        "wikipedia": 3,
+        "dreamscrape": 320,
+        "gutenberg": 12
+      },
+      "total_frequency": 335,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...수가 있다. 물 분자는 산소 원소 1개와 수소 원소 2개가 결합된 상태이므로 수소 원소 반지름이 25pm(피코미터)이고, 산소 원소 반지름 60pm, 공유 결합 길이 95.84pm(..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'ring' → 한국어 '반지'] DreamScrape에서 320회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[jung] ...there it crackles within                         and coils in a ring.                         it must be poisoned.                         here it c..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "바람",
+      "keyword_en": "wind",
+      "category": "자연",
+      "frequency": {
+        "sillok": 7,
+        "encykorea": 1,
+        "wikipedia": 15,
+        "dreamscrape": 229,
+        "gutenberg": 77
+      },
+      "total_frequency": 329,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...(龜城君)이준(李浚)등이 치사(致詞)하기를, \"이제 천재일우(千載一遇)의 운수를 만나니, 바람이 범을 따르고 구름이 용(龍)을 따릅니다. 요망한 기운이 하늘에 가득찼으나, 한 차례의..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...떨어뜨렸고, 한 사람은 액을 막으려고 문 위에 걸어두는 쑥 을 보았으며, 다른 한 사람은 바람 이 불어 꽃 이 떨어지는 꿈을 꾸었다. 세 사람이 점몽자(占夢者)에게 갔으나 점몽자는 집..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...적혈구의 수가 저지의 동물보다 많아서 불편없이 활동할 수가 있다. 고산 지역은 또 강한 바람이 불기 때문에 새나 곤충은 많이 날지 않거나 날개 등이 퇴화되어 있다. 따라서 고산에 사..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "출산",
+      "keyword_en": "birth",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 1,
+        "wikipedia": 10,
+        "dreamscrape": 174,
+        "gutenberg": 136
+      },
+      "total_frequency": 321,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...였다. 일찍이 꿈에전조(前朝)의 역신(逆臣)정중부(鄭仲夫)를 보고 나서여립을 잉태하였는데 출산하는 날 밤이 되자 또중부를 만나는 꿈을 꾸었다. 이웃 사람이 남자 아이를 낳은 것을 하례..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...한다고 여겨진다. 태몽은 과학적으로 증명된 현상은 아니지만, 대한민국 문화권에서는 임신과 출산의 과정을 축하하고 태어날 아이에 대한 기대와 희망을 공유하는 중요한 상징적, 사회적 장치..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'birth' → 한국어 '출산'] DreamScrape에서 174회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "닭",
+      "keyword_en": "rooster",
+      "category": "동물",
+      "frequency": {
+        "sillok": 21,
+        "encykorea": 6,
+        "wikipedia": 10,
+        "dreamscrape": 277
+      },
+      "total_frequency": 314,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...오며, 각각 그곳의 실농(失農)한 민가(民家)에서 포화(布貨)와 잡물(雜物)로써 바꾸는 까닭에 민간(民間)에게 유리합니다. 과반수를 바꿈에 이르러 이것을 금하면 조정의 명령이 가벼워..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...의 관심사가 없다. 서로 마주하기도 싫어하기 때문에 성격차이를 해소시킬 수 없다. 범띠+ 닭띠 : 어느 정도는 서로 유보자세를 취하며 의사소통에는 문제가 있다. 서로 성질을 돋우기..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...깨끗하다고 한다.   갤러리   같이 보기 멧돼지 제주흑돼지 돼지고기 돼지 인플루엔자 소 닭 돼지고기를 금지하는 종교적인 이유   각주   참고 문헌   외부 링크  위키미디어 공용..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "곰",
+      "keyword_en": "bear",
+      "category": "동물",
+      "frequency": {
+        "sillok": 3,
+        "wikipedia": 5,
+        "dreamscrape": 250,
+        "gutenberg": 56
+      },
+      "total_frequency": 314,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...게 배위(配位)되니 풍교(風敎)에 도움됨이 있었도다. 제비[燕]가 중매하여 경사 있었고, 곰[熊]이 꿈에 보여 상서(祥瑞)가 뭉쳤도다. 성스러운 자손들이 크게 궁정(宮庭)에 퍼지니,..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...오랜 기간을 버티는 전략을 쓴다.   경쟁자 호랑이는 늪악어, 바다악어, 승냥이, 아무르불곰, 표범, 회색늑대와 서식지를 공유하며 종종 먹이를 두고 충돌한다. 호랑이는 승냥이, 표범..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'bear' → 한국어 '곰'] DreamScrape에서 250회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "달",
+      "keyword_en": "moon",
+      "category": "자연",
+      "frequency": {
+        "sillok": 102,
+        "encykorea": 24,
+        "wikipedia": 39,
+        "dreamscrape": 96,
+        "gutenberg": 41
+      },
+      "total_frequency": 302,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "화운(火雲)이 빙빙 돌아 뜬 구름 일어나고, 달 그림자 밝을락 말락 강물에 비치도다. 홀연히 베개 위에 꿈을 처음 깨니 이미항하사겁(恒河..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...이띠’라고도 한다. 인시(寅時)는 오전 3시부터 오전 5시까지, 방위는 동북동(東北東), 달은 겨울 정월, 계절로는 정월 입춘 에 2월 경칩 전날까지, 오행은 목(木), 음양은 양(..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...시작할 때에는 꿈 작업의 모든 토의에서 익명을 유지할 것에 동의하여야 한다. 비밀을 지켜 달라고 구체적으로 요청을 하지 않은 경우에는 소집단 구성원들은 자유롭게 그들의 경험을 소집단..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "임신",
+      "keyword_en": "pregnant",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 18,
+        "wikipedia": 15,
+        "dreamscrape": 218,
+        "gutenberg": 42
+      },
+      "total_frequency": 293,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "이현로가이용(李瑢)에게 글을 통하기를, \"이달 16일 [임신] 밤에 내가 꿈을 꾸니 지존(至尊)을 대하여 조용하게 치도(治道)를 논하고 또 남은 음식..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...가 좋다 돼지꿈을 꾸면 재수가 좋다. 자신이 죽는 꿈이나, 사람을 죽이는 꿈은 길몽이다. 임신한 여성이나 그 주변의 사람들이 용 꿈이나 과일 꿈, 기타 의미심장한 꿈을 꾸면 이는 태몽..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'pregnant' → 한국어 '임신'] DreamScrape에서 208회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "섬",
+      "keyword_en": "island",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 22,
+        "encykorea": 12,
+        "wikipedia": 12,
+        "dreamscrape": 234,
+        "gutenberg": 12
+      },
+      "total_frequency": 292,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...高興伯)을 주고, 특별히습을 제수하여 과의 상장군(果毅上將軍)을 삼았다. 또태종(太宗)을 섬기어 원종 공신(元從功臣)이 되고, 여러 번 옮기어 예조·형조·병조·이조 전서(吏曹典書)가..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...54년에 간행한 시화집. 늑도 자연지리 지명 국가문화유산 경상남도 사천시 늑도동에 속하는 섬. 더보기  개 개 개 순천 낙안읍성 의구비 정측면 의견비 맹견도 흑구도 / 김두량 모견도..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...m, 작은 것은 10cm인 것도 있다. 현재 456속의 약 2,900종으로 남극과 아일랜드섬을 제외한 세계의 각 대륙에 널리 분포하며, 일부는 북극권 부근까지 서식하고 있다.   어..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "거울",
+      "keyword_en": "mirror",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 4,
+        "encykorea": 1,
+        "wikipedia": 2,
+        "dreamscrape": 267,
+        "gutenberg": 2
+      },
+      "total_frequency": 276,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...불초한 마음을 부렸고,남이(南怡)는 자신이이시애(李施愛)를 토벌하였으면서도 오히려 전철을 거울삼지 않고 자신이 범하였으니, 간신의 화를 또한 거울삼을 만하다. 대저 부도한 사람이 은총..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...실려 있다. 옛날에 유생 세 사람이 과거 를 보러 가다가 각기 꿈을 꾸었다. 한 사람은 거울 을 땅에 떨어뜨렸고, 한 사람은 액을 막으려고 문 위에 걸어두는 쑥 을 보았으며, 다른..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...명한 칼을 바다에 던졌다고 전해지며, 기노 쓰라유키도 같은 목적으로 스미요시 바다에 금속 거울을 던졌다. 일본 불교도 용을 불법에 종속시켜 용을 받아들였다. 일본 불교 신인 벤텐과 관..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "사다리",
+      "keyword_en": "ladder",
+      "category": "사물/장소",
+      "frequency": {
+        "dreamscrape": 270,
+        "gutenberg": 1
+      },
+      "total_frequency": 271,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'ladder' → 한국어 '사다리'] DreamScrape에서 270회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...the dream. the dream of a lady is as follows: _a servant girl is standing on a ladder as though to clean the windows, and has with her a chimpanzee and a gorilla cat..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "싸움",
+      "keyword_en": "fighting",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 5,
+        "encykorea": 2,
+        "wikipedia": 4,
+        "dreamscrape": 243,
+        "gutenberg": 5
+      },
+      "total_frequency": 259,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...부려서, 드디어 중병(衆兵)을 일으켜 스스로 천주(天誅)를 불렀다. 관군(官軍)들이 이미 싸움에 임(臨)하게 되자, 버마재비[螗螂]가 감히 수레를 막는 것과 같았다. 경이 편비(偏裨)..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...범주로 구분된다. 첫 번째 범주에는 마스티프, 카네코르소, 그레이트데인 같은 대형 사각형 싸움개들이 포함되고, 두 번째 범주에는 기능적 특징이 있는 서양의 모든 중 · 대형견들 즉,..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...리는 증상을 일으키며 때로는 눈을 멀게도 한다.   수컷끼리의 다툼 뱀은 때때로 수컷끼리 싸움이 벌어진다. 전형적인 싸움은 두 뱀이 몸을 곧추세워 서로 몸을 감고 상대를 바닥에 누른다..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "키스",
+      "keyword_en": "kissing",
+      "category": "기타",
+      "frequency": {
+        "dreamscrape": 223,
+        "gutenberg": 3
+      },
+      "total_frequency": 226,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'kissing' → 한국어 '키스'] DreamScrape에서 223회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...writhing movements of   the body (accompanied by motions of the lips to signify kissing,   entwining of the arms for embraces), whereupon she hurries into   another ro..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "동굴",
+      "keyword_en": "cave",
+      "category": "사물/장소",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 8,
+        "dreamscrape": 166,
+        "gutenberg": 34
+      },
+      "total_frequency": 209,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...와 장소, 유래가 된 늑대의 종류에 대한 구체적 정보는 부족하지만 중동 지역의 팔레가우라 동굴에서 1만 4천년 된 최초의 개 뼈가 발굴되었기에 개의 가축화 시기는 이보다 앞서는 것으로..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...가지고 있기 때문에 용이 거의 모든 문화권에 나타난다고 결론 내린다. 용은 보통 \"어두운 동굴, 깊은 웅덩이, 험한 산맥, 바다 밑바닥, 유령 숲\"에 살고 있다고 하는데, 이 모든 곳..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'cave' → 한국어 '동굴'] DreamScrape에서 166회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "사슴",
+      "keyword_en": "deer",
+      "category": "동물",
+      "frequency": {
+        "sillok": 2,
+        "wikipedia": 3,
+        "dreamscrape": 198
+      },
+      "total_frequency": 203,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "못하고 돌아갔다. 그날 밤 꿈에 한 신인(神人)이 사례하기를, \"사슴은 나의 아들인데, 그대의 구호를 힘입어서 죽지 아니하였으니, 마땅히 그대의 자손으로 하여..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...최상위 포식자로, 먹이 종의 풍부함과 체중을 주요 먹이 선택 기준으로 삼는다.  주로 삼바사슴, 백두산사슴, 바라싱가, 인도들소, 멧돼지와 같은 대형 및 중형 우제류를 잡아먹고, 원숭..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'deer' → 한국어 '사슴'] DreamScrape에서 198회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "쥐",
+      "keyword_en": "mouse",
+      "category": "동물",
+      "frequency": {
+        "sillok": 3,
+        "encykorea": 4,
+        "wikipedia": 16,
+        "dreamscrape": 177
+      },
+      "total_frequency": 200,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...군흉(群兇)들이 이리처럼 도망치니, 쌓인 달걀이 무너지듯 할 뿐만 아니라, 적의 괴수가 쥐처럼 도망치다가 마침내 쇠도끼에 복주(伏誅)되었도다. 일찍이협순(浹旬)도 되지 못하여 갑자..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...동이 때로 만용이 되는 수도 있다. 범띠와 다른 띠와의 관계는 대략 다음과 같다. 범띠+ 쥐띠 : 공통의 관심사가 거의 없다. 서로의 교제를 전혀 고려하지 않을 것이다. 냉정을 유지..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...색깔을 가지고 있었고 유향을 생산하는 나무를 좋아했다고 한다. 헤로도토스는 뱀의 날개가 박쥐의 날개와 같았으며, 모든 땅에서 발견되는 독사와 달리 날개 달린 뱀은 아라비아에서만 발견..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "폭풍",
+      "keyword_en": "storm",
+      "category": "자연",
+      "frequency": {
+        "sillok": 1,
+        "wikipedia": 4,
+        "dreamscrape": 175,
+        "gutenberg": 12
+      },
+      "total_frequency": 192,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...아올 때에 예은(睿恩)의 우악(優渥)함을 거듭 입을 것을 기약하였겠습니까? 바다의 군사가 폭풍을 만났으나, 다행히 산동(山東)에 의지하였고, 변경의 백성이 사로잡혀서 요동(遼東)으로..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...동의 신화에 처음 등장하며 고대 메소포타미아 예술과 문학에 나타난다. 거대한 뱀을 죽이는 폭풍의 신에 대한 이야기는 거의 모든 근동 및 인도유럽 신화에 걸쳐 나타난다. 유명한 원형 용..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'storm' → 한국어 '폭풍'] DreamScrape에서 175회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "절",
+      "keyword_en": "temple",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 70,
+        "encykorea": 24,
+        "wikipedia": 35,
+        "dreamscrape": 33,
+        "gutenberg": 29
+      },
+      "total_frequency": 191,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...깨고 난 후에 보통으로 여기고 이상히 생각하지 않았더니, 또 꿈에 백룡이 다시 나타나서 간절히 청하기를, \"공은 어찌 내 말을 생각하지 않습니까?\"  가서 보니, 구름과 안개가 어두..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...인시(寅時)는 오전 3시부터 오전 5시까지, 방위는 동북동(東北東), 달은 겨울 정월, 계절로는 정월 입춘 에 2월 경칩 전날까지, 오행은 목(木), 음양은 양(陽), 대응하는 서양..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...이는 태몽이다. 누군가 혹은 어떤 일이 쫓기는 꿈을 꾸면 하는 일에 실패하거나, 심한 좌절감을 느끼게 된다.. 한국에서는 꿈풀이가 민속 신앙과 깊은 관련이 있다. 꿈은 단순한 무의..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "숲",
+      "keyword_en": "forest",
+      "category": "자연",
+      "frequency": {
+        "sillok": 2,
+        "encykorea": 1,
+        "wikipedia": 13,
+        "dreamscrape": 150,
+        "gutenberg": 20
+      },
+      "total_frequency": 186,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...없게 이루었고, 기정(奇正)의 병법을 무궁하게 변화하니, 빠르기가 바람과 같았고 느리기가 숲과 같았고, 군사를 하늘에 감추고 땅에 숨기었도다. 예봉(銳鋒)이 맞닿고 칼날을 부딪치자..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...밑에 이르렀는데, 층만(層巒)이 깊었고 산봉이 험하고 그윽하였다. 도화(桃花) 수십 주가 숲으로 이르는 작은 길을 표시하고 있었는데, 그 길이 여러 갈래였다. 어찌할 바를 몰라 우뚝..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...통째로 삼킨다.   생활   사는 곳 뱀은 전 세계 거의 대부분의 곳에서 발견되며 사막·숲·대양·호수·개울 등지에 서식한다. 보통 땅 위에서 생활하고, 몇몇 종만 땅 속에서 산다...."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "꽃",
+      "keyword_en": "flower",
+      "category": "자연",
+      "frequency": {
+        "sillok": 6,
+        "encykorea": 3,
+        "wikipedia": 12,
+        "dreamscrape": 142,
+        "gutenberg": 20
+      },
+      "total_frequency": 183,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...위엄과 덕행을 시기하여 해치려 하므로태종(太宗)이 맑게 살피고 잘라 없앤 일이니,\"고려의 꽃이 혼미하여 국운이 돌아갈 데가 있는데, 저 외로운 신하가 스스로 헤아리지  않고 나무 위..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...사람은 액을 막으려고 문 위에 걸어두는 쑥 을 보았으며, 다른 한 사람은 바람 이 불어 꽃 이 떨어지는 꿈을 꾸었다. 세 사람이 점몽자(占夢者)에게 갔으나 점몽자는 집에 없고 그..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...출생을 암시하거나 그 아이의 미래 성격과 운명을 나타내는 꿈이다. 용, 호랑이, 나비, 꽃 등이 등장하는 꿈이 대표적인 예로 꼽힌다. 2. 길몽과 흉몽 길몽(吉夢): 성공과 행운을..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "성직자",
+      "keyword_en": "priest",
+      "category": "인물",
+      "frequency": {
+        "wikipedia": 1,
+        "dreamscrape": 162,
+        "gutenberg": 13
+      },
+      "total_frequency": 176,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...문서에 묘사되어 있다. 건축의 주된 일은 수도원과 대성당을 짓는 것이었다. 900년경부터 성직자와 장인들의 운동이 유럽에 건축 지식을 전파했고, 로마네스크와 고딕이라는 범유럽 양식이 탄..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'priest' → 한국어 '성직자'] DreamScrape에서 162회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[jung] ...of the pious abbé oegger which anatole france has communicated to us.[52] this priest was a hypercritical man, and much given to phantasies, especially in regard to..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "여왕",
+      "keyword_en": "queen",
+      "category": "인물",
+      "frequency": {
+        "wikipedia": 1,
+        "dreamscrape": 158,
+        "gutenberg": 17
+      },
+      "total_frequency": 176,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...영어에서 \"다른 무언가를 대신하는 것\"이라는 의미는 1590년 에드먼드 스펜서의 《요정 여왕》(Faerie Queene)에서 처음 기록되었다.   개념 및 정의 상징은 종종 다층적인..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'queen' → 한국어 '여왕'] DreamScrape에서 158회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...ining students who are singing or rather yelling, with great delight: “when the queen of sweden with closed shutters and the candles of apollo....”  she does not hea..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "시험",
+      "keyword_en": "exam",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 13,
+        "encykorea": 8,
+        "wikipedia": 1,
+        "dreamscrape": 153
+      },
+      "total_frequency": 175,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...書)를 배우고 익혔으나, 돌이켜 보면 박대(博大)한 선비가 아니고, 궁마(弓馬)의 기능을 시험했으나 지용(智勇)의 무사(武士)가 못됨을 깊이 자인(自認)하니, 어찌묘선(妙選)에 외람되..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...다. ⑨ 잔나비띠 해 : 범띠 생에게는 시련기이다. 분노와 좌절이 그의 참을성과 인내심을 시험할 것이다. 따라서 반대의견도 너무 큰 소리로 내지 말고, 송사로 이어질 대결관계는 피하는..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...화하기 위해 대부분의 선진국에서는 건축 자재 및 비품에 대해 내화성, 가연성 및 인화성을 시험한다. 차량 및 선박에 사용되는 실내 장식, 카펫 및 플라스틱도 시험 대상이다. 화재 예방..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "학",
+      "keyword_en": "",
+      "category": "동물",
+      "frequency": {
+        "sillok": 55,
+        "encykorea": 64,
+        "wikipedia": 41
+      },
+      "total_frequency": 160,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "하니, 임금이, \"그렇다. 내가 어려서부터 학문에 꿈을 독실히 하여 일찍이 조금도 게을리 하지 아니했다.《대학연의》는 마땅히 다시 자상..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...경주 김유신묘 십이지 호석 인상 탁본(탑본) 다음 슬라이드 이전 슬라이드  김선풍(중앙대학교, 국문학) 민간신앙 유적 강릉 강문동 짐대백이 강원특별자치도 강릉시에 있는 소나무 장대..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...도 수면 중에 종종 꿈을 꾼다. 보통은 깨어난 후 회상되는 회상몽을 말한다.   꿈의 신경학 일반적으로 동의하는 생물학적인 꿈의 정의는 없다. 일반적인 관찰에 의하면, 꿈은 렘(RE..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "과일",
+      "keyword_en": "fruit",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 2,
+        "encykorea": 2,
+        "wikipedia": 5,
+        "dreamscrape": 127,
+        "gutenberg": 21
+      },
+      "total_frequency": 157,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...조금이나마 작은 정성을 펴는 것은 오직 전례(展禮)에 있다.탐라(耽羅)에서 바친 두 가지 과일이 마침 도착하였도다."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...이 생긴다. 큰 나무에 오르면 명성을 날린다. 우물 위에 뽕나무 가 나면 근심이 생긴다. 과일나무 많은 곳을 지나가면 횡재를 한다. ⑧ 그밖의 해몽 : 집안으로 관 이 들어오면 모든..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...는 꿈이나, 사람을 죽이는 꿈은 길몽이다. 임신한 여성이나 그 주변의 사람들이 용 꿈이나 과일 꿈, 기타 의미심장한 꿈을 꾸면 이는 태몽이다. 누군가 혹은 어떤 일이 쫓기는 꿈을 꾸면..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "사자",
+      "keyword_en": "lion",
+      "category": "동물",
+      "frequency": {
+        "sillok": 4,
+        "encykorea": 2,
+        "wikipedia": 6,
+        "dreamscrape": 103,
+        "gutenberg": 28
+      },
+      "total_frequency": 143,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...땅합니다. 이튿날 17일[癸酉]에 이를 써서 밀봉(密封)하고 상자를 수건으로 싸서, 이제 사자[使价]의 인편에 받들어 올립니다."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...도 허구성이 전혀 개입되지 않았다고 보기 어렵다. 중종 때의 심의(沈義) 가 기록한 ｢ 몽사자연지(夢謝自然志) ｣는 몽기류이면서 서술구조면에서는 몽유록 에 접근되어 있다. ｢몽사자연지..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...급이 나타난다. 수메르어 시에서 위대한 왕들은 종종 거대한 뱀 괴물인 우숨갈에 비유된다. 사자의 앞부분과 새의 뒷다리, 꼬리, 날개를 가진 용을 닮은 생물이 아카드 제국(c. 2334..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "임금",
+      "keyword_en": "",
+      "category": "인물",
+      "frequency": {
+        "sillok": 134,
+        "encykorea": 3,
+        "wikipedia": 2
+      },
+      "total_frequency": 139,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "임금이 잠저(潛邸)에 있을 때, 꿈에 신인(神人)이 금자[金尺]를 가지고 하늘에서 내려와 주면..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "..., 해례, 정인지 서문 등을 담아 간행한 훈민정음 해설서. 한글 문자 개념 조선의 제4대 임금인 세종대왕이 훈민정음이라는 이름으로 창제하여 1446년(세종 28년)에 반포한 우리나라..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...한 장난을 했다는 사실과, 그 풍습을 소개하는 기록이 남아있다. 또한 매년 첫눈이 내리면 임금에게 하례를 하였다.   일본 일본에는 세계적으로 유명한 눈 축제인 삿포로 눈축제가 있다...."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "호랑이",
+      "keyword_en": "tiger",
+      "category": "동물",
+      "frequency": {
+        "sillok": 4,
+        "encykorea": 3,
+        "wikipedia": 11,
+        "dreamscrape": 116
+      },
+      "total_frequency": 134,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...되어 상이 그에게 염증을 내어,이양의 지위를 높임으로써 그에게 맞서도록 한 것인데, 이는 호랑이를 키워 호랑이를 제거하는 격이었다. 근래의 정사가 자못 중간에 제수하는 폐단이 있어 이미..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...화합하는 띠는 말띠·개띠이며, 불화하는 띠는 잔나비띠이다.  12띠 중 세 번째의 띠. 호랑이띠.  12띠 중 세 번째 띠로 인년생(寅年生)을 가리킨다. ‘호랑이띠’라고도 한다. 인시..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...: 태몽은 아이의 출생을 암시하거나 그 아이의 미래 성격과 운명을 나타내는 꿈이다. 용, 호랑이, 나비, 꽃 등이 등장하는 꿈이 대표적인 예로 꼽힌다. 2. 길몽과 흉몽 길몽(吉夢):..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "돼지",
+      "keyword_en": "pig",
+      "category": "동물",
+      "frequency": {
+        "sillok": 1,
+        "encykorea": 5,
+        "wikipedia": 13,
+        "dreamscrape": 104,
+        "gutenberg": 4
+      },
+      "total_frequency": 127,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...(禍心)을 품고 주진(州鎭)의 장수(將帥)와 수령(守令)을 죽이고, 드디어 군사를 일으켜 돼지같이 돌격하여, 악(惡)이 이미 하늘에 가득찰 정도로 지극하였고 분(憤)이 실로 온 천하(..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...소통에 아무런 어려움이 없다. 함께 커다란 성공과 번영을 이룰 수 있는 관계이다. 범띠+ 돼지띠 : 안전하고 성공적인 상대이다. 함께 하면 사랑과 행복이 있을 것이다. 애정과 사업에..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...이야기이다. 다음은 한국에서 전통적으로 알려진 꿈풀이의 예이다. 과학적인 근거는 없지만 돼지꿈을 꾸거나 조상꿈을 꾸고서 복권을 산다거나 하는 일은 현대에도 일어나고 있다.  높은 곳..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "낯선 사람",
+      "keyword_en": "stranger",
+      "category": "인물",
+      "frequency": {
+        "dreamscrape": 120,
+        "gutenberg": 6
+      },
+      "total_frequency": 126,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'stranger' → 한국어 '낯선 사람'] DreamScrape에서 120회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...with depressing force. on the other hand, the wart on the forehead of a passing stranger, of whom we did not think for a second after he was out of sight, plays its par..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "부모",
+      "keyword_en": "parent",
+      "category": "인물",
+      "frequency": {
+        "sillok": 18,
+        "encykorea": 6,
+        "wikipedia": 5,
+        "dreamscrape": 78,
+        "gutenberg": 17
+      },
+      "total_frequency": 124,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...法典)을 힘써야 하겠다. 이에 경을 적개 1등 공신(敵愾一等功臣)으로 책훈(策勳)하여 그 부모와 처(妻)에게까지 벼슬을 주고, 유사(宥赦)가 영세토록 미치게 한다. 인하여 노비 13구..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...간신앙 개념 신병이라 불리는 종교체험을 거쳐 입무한 무당. 종교인. 세습무 민간신앙 개념 부모로부터 무당의 신분이나 직능을 물려받은 무당. 종교인. 명두 민간신앙 개념 무당이 몸주신의..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...민국의 전통적인 민간 신앙이자 고유 문화 중 하나이다. 주로 임산부 본인이나 남편, 또는 부모, 시부모, 형제자매, 지인 등 태아와 가까운 관계의 사람이 꾸게 된다. 태몽은 잉태를 예..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "구름",
+      "keyword_en": "cloud",
+      "category": "자연",
+      "frequency": {
+        "sillok": 16,
+        "encykorea": 1,
+        "wikipedia": 10,
+        "dreamscrape": 84,
+        "gutenberg": 9
+      },
+      "total_frequency": 120,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...다시 나타나서 간절히 청하기를, \"공은 어찌 내 말을 생각하지 않습니까?\"  가서 보니, 구름과 안개가 어두컴컴한데, 백룡과 흑룡이 한창 못 가운데서 싸우고 있었다.도조가 흑룡을 쏘니..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...으로 시 한 수를 지었더니 그들은 내 시를 보고 선어(仙語)라고 칭찬하였다. 이윽고 붉은 구름이 봉우리에 떨어지는 소리에 잠에서 깨어났다.” 이와 같은 꿈은 꿈속에서 시를 지었고, 그..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...낸다고 한다. 한국 신화 속 용은 주로 물과 농업과 관련된 상서로운 존재이며, 종종 비와 구름을 가져오는 존재로 여겨진다. 따라서 많은 한국 용은 강, 호수, 바다 또는 깊은 산속 연..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "감옥",
+      "keyword_en": "prison",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 2,
+        "encykorea": 1,
+        "dreamscrape": 107,
+        "gutenberg": 1
+      },
+      "total_frequency": 111,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...남보듯이 하고 국난에 달려가지 않았으니, 그 죄는 용서 받을 수 없습니다. 그런데 잠깐 감옥에 갇혔다가 전리(田里)로 돌아갔으니 형벌에 대한 실수가 큽니다. 이 사람을 죄주지 않고..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": ".... 개신교동인지. 서대문형무소 근대사 제도 대한제국기에 조선통감부가 서울 현저동에 설치한 감옥.  김교신 성서조선 다음 슬라이드 이전 슬라이드  김정환(고려대학교, 교육학) 학교교육..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'prison' → 한국어 '감옥'] DreamScrape에서 107회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "달걀",
+      "keyword_en": "egg",
+      "category": "사물/장소",
+      "frequency": {
+        "sillok": 1,
+        "wikipedia": 2,
+        "dreamscrape": 82,
+        "gutenberg": 24
+      },
+      "total_frequency": 109,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...번 흔드니, 산악(山岳)이 동요(動搖)하였도다. 군흉(群兇)들이 이리처럼 도망치니, 쌓인 달걀이 무너지듯 할 뿐만 아니라, 적의 괴수가 쥐처럼 도망치다가 마침내 쇠도끼에 복주(伏誅)되..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...서야 비로소 식용으로 키우기 시작하였다. 닭의 어린 개체는 병아리라 부른다. 닭의 알은 \"달걀\" 또는 \"계란\"이라 부른다.   외형 머리꼭지에 벼슬이 있고, 부리 아래에는 육수(肉須)..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'egg' → 한국어 '달걀'] DreamScrape에서 82회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "홍수",
+      "keyword_en": "flood",
+      "category": "자연",
+      "frequency": {
+        "sillok": 2,
+        "wikipedia": 6,
+        "dreamscrape": 70,
+        "gutenberg": 25
+      },
+      "total_frequency": 103,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...의 일을 보니, 재변이 잇따라 일어나서 일월 성신의 변이와 산하 목석(山河木石)의 괴변과 홍수와 가뭄, 바람과 천둥의 재앙이 없는 해가 없다가 마침내는 전고에 없던 변고를 불러왔습니다..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...도 다른 여러 문헌에서 마찬가지이다. 회남자에 따르면, 사악한 검은 용이 한때 파괴적인 대홍수를 일으켰으며, 이 홍수는 여신 여와가 용을 죽여 끝냈다.  수많은 민족의 용 신화가 중국..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'flood' → 한국어 '홍수'] DreamScrape에서 70회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "토끼",
+      "keyword_en": "rabbit",
+      "category": "동물",
+      "frequency": {
+        "sillok": 1,
+        "encykorea": 3,
+        "wikipedia": 9,
+        "dreamscrape": 89
+      },
+      "total_frequency": 102,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...치게 하였다. 반드시 굳은 갑옷을 입고 예리한 칼을 잡고, 말에 땀을 흐르게 하고 교활한 토끼를 죽이는 것만을 공(功)으로 삼는 것이 아니다. 그대의 공훈과 그대의 업적은 논(論)하면..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...보적 자세를 취하는 관계이다. 공동의 목표를 위해서만 함께 일할 수 있을 것이다. 범띠+ 토끼띠 : 서로의 교제를 그런 대로 유지할 만한 상대이다. 큰 충돌은 없지만, 그렇다고 썩 우..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...하면서 전 세계로 퍼져나갔다. 중국의 십이지에는 포함되어 있지 않지만 베트남과 네팔에서는 토끼 대신 고양이가 십이지 중 하나다.   어원 ‘고양이’의 옛 형태 중 가장 오래된 기록 중..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "사과",
+      "keyword_en": "apple",
+      "category": "사물/장소",
+      "frequency": {
+        "encykorea": 2,
+        "wikipedia": 4,
+        "dreamscrape": 84,
+        "gutenberg": 11
+      },
+      "total_frequency": 101,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...밀양 출신. 경성여자고등보통학교를 거쳐 일본 나라여자고등사범학교(奈良女子高等師範學校) 가사과를 졸업한 뒤 귀국, 대구여자고등보통학교·이화여자고등학교 교사로 있었다. 광복 후 서울대학..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...ae) 제노데르무스과 (Xenodermatidae) 파레아스과 (Pareatidae) 살무사과 (Viperidae) 호말롭시스과 (Homalopsidae) 람프로피스과 (Lamprop..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'apple' → 한국어 '사과'] DreamScrape에서 84회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "귀신",
+      "keyword_en": "ghost",
+      "category": "인물",
+      "frequency": {
+        "sillok": 9,
+        "encykorea": 2,
+        "wikipedia": 2,
+        "dreamscrape": 70,
+        "gutenberg": 16
+      },
+      "total_frequency": 99,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...과 무엇이 다르겠습니까? 아아, 인정(人情)은 화복(禍福)에 버릇이 들어 동요하기 쉽고, 귀신은 형체가 없어 알기 어려운 것이니, 동요하기 쉬운 인정을 가지고 알기 어려운 이치를 연구..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...(靑尨)과 황방(黃尨)이 등장한다. 청방은 청삽살개, 황방은 황삽살개를 일컫는데 삽살개는 귀신을 본다든지 액운 쫓는 개로 유명하다. 최근에는 개를 대하는 사람들의 태도와 생각에 많은..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...리가 들려올 수도 있고, 뱃고동 소리처럼 큰 소리가 들릴 수도 있다. 그리고 그때 놀라면 귀신처럼 형체가 보일 수도 있고, 행복한 생각을 하면 좋은 이미지가 보일 수도 있다. 어딘가로..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "악몽",
+      "keyword_en": "nightmare",
+      "category": "개념",
+      "frequency": {
+        "wikipedia": 7,
+        "dreamscrape": 70,
+        "gutenberg": 18
+      },
+      "total_frequency": 95,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...한다. 예를 들어, 꿈에서 죽음을 경험하면 새로운 시작을 뜻한다고 해석되기도 한다. 6. 악몽: 불안감, 공포심, 스트레스 등으로 인해 나타나는 부정적인 꿈으로, 심리적 압박 상태를..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'nightmare' → 한국어 '악몽'] DreamScrape에서 70회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...crowded, and of flight, and a great many of them are subject to the well-known nightmare, which, by the way, boerner has succeeded in producing experimentally by lying..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "천사",
+      "keyword_en": "angel",
+      "category": "인물",
+      "frequency": {
+        "wikipedia": 1,
+        "dreamscrape": 82,
+        "gutenberg": 11
+      },
+      "total_frequency": 94,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...한계시록 12장 7-9절은 다음과 같이 선언한다: \"하늘에 전쟁이 있었다. 미가엘과 그의 천사들이 용과 싸웠다. 용과 그의 천사들도 싸웠으나, 그들은 패배하였고 하늘에는 더 이상 그들..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'angel' → 한국어 '천사'] DreamScrape에서 82회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...ave wings like angels and—this is the important thing—they fly away. our little angel-maker remains alone, think of it, the only one after such a multitude! the feat..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "코끼리",
+      "keyword_en": "elephant",
+      "category": "동물",
+      "frequency": {
+        "wikipedia": 3,
+        "dreamscrape": 83,
+        "gutenberg": 5
+      },
+      "total_frequency": 91,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...아일리아누스의 동물에 관하여(On Animals)라는 책 모음에 따르면, 아이티오피아에는 코끼리를 사냥하고 가장 오래 사는 동물만큼 오래 살 수 있으며 길이가 55m에 달하는 용 종족이..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'elephant' → 한국어 '코끼리'] DreamScrape에서 83회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[jung] ...splendid, six-rayed, in color rosy-pearl,        whereof the token was an elephant        six-tusked and white as milk of kamadhuk—        shot through the void;..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "그림자",
+      "keyword_en": "shadow",
+      "category": "개념",
+      "frequency": {
+        "sillok": 5,
+        "wikipedia": 3,
+        "dreamscrape": 75,
+        "gutenberg": 7
+      },
+      "total_frequency": 90,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "화운(火雲)이 빙빙 돌아 뜬 구름 일어나고, 달 그림자 밝을락 말락 강물에 비치도다. 홀연히 베개 위에 꿈을 처음 깨니 이미항하사겁(恒河沙刼)속..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...늬로 이루어져 있고, 끝은 검은색이다. 이 줄무늬는 나무, 갈대, 키 큰 풀과 같이 빛과 그림자의 수직 패턴이 있는 식물안에서 위장하는 데 유리하다.   색상 변이  일부 벵골호랑이들은..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'shadow' → 한국어 '그림자'] DreamScrape에서 75회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "거미",
+      "keyword_en": "spider",
+      "category": "동물",
+      "frequency": {
+        "wikipedia": 3,
+        "dreamscrape": 80
+      },
+      "total_frequency": 83,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...馬蛭, 일본어: ウマビル, 영어: horse-leech, 독일어: Pferdeegel) 말거미 말곰 (중국어: 馬熊) 말매미 말멸구 말벌 (중국어: 馬蜂, 헝가리어: lódarázs)..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'spider' → 한국어 '거미'] DreamScrape에서 80회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "고래",
+      "keyword_en": "whale",
+      "category": "동물",
+      "frequency": {
+        "wikipedia": 7,
+        "dreamscrape": 55,
+        "gutenberg": 19
+      },
+      "total_frequency": 81,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...일부 지역(뉴질랜드 등)에서는 야생화된 돼지가 환경에 피해를 주기도 한다. 또한 돼지는 돌고래에 견줄 만큼 매우 영리하여 세 살 아이 정도의 지능을 가지고 있다. 돼지의 가축화는 근동..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'whale' → 한국어 '고래'] DreamScrape에서 55회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[jung] ...αγξ; moreover, the finger-joint[447] is called φάλαγξ. φάλλαινα or φάλαινα is a whale. now φαλός appears with the meaning “shining, brilliant.” the indo-germanic roo..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "연인",
+      "keyword_en": "lover",
+      "category": "인물",
+      "frequency": {
+        "dreamscrape": 59,
+        "gutenberg": 14
+      },
+      "total_frequency": 73,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'lover' → 한국어 '연인'] DreamScrape에서 59회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...snow, and found two little lizards half-frozen and buried in the snow. being a lover of animals, he picked them up, warmed them, and put them back into a crevice in..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "늑대",
+      "keyword_en": "wolf",
+      "category": "동물",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 5,
+        "dreamscrape": 60,
+        "gutenberg": 4
+      },
+      "total_frequency": 70,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "개 개는 개과에 속하는 포유동물이다. 늑대로부터 분기된 개는 수렵 채집하는 인간 종족을 따라 전 세계에 퍼져 살게 되는데 1만년 전..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...는 전략을 쓴다.   경쟁자 호랑이는 늪악어, 바다악어, 승냥이, 아무르불곰, 표범, 회색늑대와 서식지를 공유하며 종종 먹이를 두고 충돌한다. 호랑이는 승냥이, 표범, 회색늑대를 우월..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'wolf' → 한국어 '늑대'] DreamScrape에서 60회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "변신",
+      "keyword_en": "transformation",
+      "category": "개념",
+      "frequency": {
+        "sillok": 1,
+        "dreamscrape": 5,
+        "gutenberg": 63
+      },
+      "total_frequency": 69,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...을 범하고 물건을 사고 판 사람 및 도망해 돌아온 사람을 받아들였다는 등의 일을 조사하고 변신(邊臣)을 참형의 죄로 논단하였다. 왕이 이르기를, \"이것은 나의 잘못인데, 어떻게 신하들..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'transformation' → 한국어 '변신'] DreamScrape에서 5회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...ld could be found all kinds of things which would inevitably lead to a thorough transformation of our psychological theories. the behaviour of the scientific critics could on..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "독수리",
+      "keyword_en": "eagle",
+      "category": "동물",
+      "frequency": {
+        "wikipedia": 2,
+        "dreamscrape": 48,
+        "gutenberg": 15
+      },
+      "total_frequency": 65,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...름이다. 많은 종은 목 부분이나 몸통을 부풀리고 꼬리를 심하게 흔들어 위협한다. 느시나 뱀독수리 같은 큰 새, 몽구스와 돼지 같은 포유류, 킹코브라와 왕뱀들, 심지어는 사람도 뱀술과 자..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'eagle' → 한국어 '독수리'] DreamScrape에서 48회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[freud] ...inent gentleman of that revolutionary period, who also had an adventure with an eagle, who is said to have suffered from incontinence of the bowels, and the like; an..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "개구리",
+      "keyword_en": "frog",
+      "category": "동물",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 5,
+        "dreamscrape": 54,
+        "gutenberg": 1
+      },
+      "total_frequency": 61,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...특별자치도 강릉시 강동면에 있는 생식기 헌납 신앙 관련 신당. 마을신당. 민속·인류 개념 개구리알먹기 경칩 무렵에 도롱뇽이나 개구리의 알을 먹는 세시풍속. 민간요법. 민속·인류 개념 경..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...은 공기를 내장에 통과시킴으로써 숨을 쉰다. 망둥어들은 피부로 산소를 빨아들이는데, 이는 개구리와 비슷하다. 꽤 많은 어류가 숨쉬는 부속기관이라 불리는 기관들을 지니도록 진화했다. 구라..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'frog' → 한국어 '개구리'] DreamScrape에서 54회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "재탄생",
+      "keyword_en": "rebirth",
+      "category": "개념",
+      "frequency": {
+        "gutenberg": 61
+      },
+      "total_frequency": 61,
+      "source_excerpts": [
+        {
+          "source": "gutenberg",
+          "excerpt": "[jung] ...n         suffering unconscious—faust.    v.—    symbolism of the mother and of rebirth                         233          the crowd as symbol of mystery—the city as..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "번개",
+      "keyword_en": "lightning",
+      "category": "자연",
+      "frequency": {
+        "sillok": 3,
+        "wikipedia": 4,
+        "dreamscrape": 36,
+        "gutenberg": 16
+      },
+      "total_frequency": 59,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...이르거든 수령(受領)할지어다. 아아! 예봉(銳鋒)을 꺾고 정예(精銳)를 패배시켜서 이미 번개같이 일소(一掃)하는 공(功)을 이루었으니,태산이 숫돌이 되고황하가 띠가 되도록 길이 노년..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...인드라는 가뭄을 상징하는 거대한 뱀인 브리트라와 싸운다. 인드라는 자신의 바즈라 (천둥 번개)를 사용하여 브리트라를 죽이고 비가 내릴 길을 열어주는데, 이는 소의 형태로 묘사된다:..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'lightning' → 한국어 '번개'] DreamScrape에서 36회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "거북이",
+      "keyword_en": "turtle",
+      "category": "동물",
+      "frequency": {
+        "encykorea": 2,
+        "wikipedia": 2,
+        "dreamscrape": 52
+      },
+      "total_frequency": 56,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...로 처가 식구들을 놀라게 하는 내용의 소화(笑話). 민속·인류 개념 기린 용 · 봉황 · 거북이와 더불어 사령이라 불려온 상상의 동물. 현대문학 개념 꿈 사람이 잠자는 동안에 생시처럼..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...활절이 되면 부활절 토끼가 부활절달걀을 나눠주는 민간 설화가 있다. 이솝 우화의 '토끼와 거북이' 이야기에서 토끼가 등장한다.   세부 종류 아마미검은멧토끼속(Pentalagus) 아마..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'turtle' → 한국어 '거북이'] DreamScrape에서 52회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "지진",
+      "keyword_en": "earthquake",
+      "category": "자연",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 3,
+        "dreamscrape": 47,
+        "gutenberg": 3
+      },
+      "total_frequency": 54,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...1922년 부산 제2상업학교를 졸업하고 일본 동경상과대학에 유학하였다가, 1923년 관동대지진으로 귀국하였고, 그 뒤부터 민속에 관심을 가지고 현지조사에 나서기 시작하였다. 1932년..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...기록에 따르면, 아펩은 여덟 남자의 키만큼 길고 부싯돌로 된 머리를 가지고 있다. 천둥과 지진은 아펩의 포효 때문에 일어난다고 생각되었으며 일식은 낮에 아펩이 라를 공격한 결과라고 여..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'earthquake' → 한국어 '지진'] DreamScrape에서 47회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "나비",
+      "keyword_en": "butterfly",
+      "category": "동물",
+      "frequency": {
+        "sillok": 2,
+        "encykorea": 3,
+        "wikipedia": 8,
+        "dreamscrape": 36,
+        "gutenberg": 4
+      },
+      "total_frequency": 53,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...을 점(占)치다가 깬 뒤에야 그것이 꿈인 줄을 압니다.장주(莊周)가 꿈에허허연(栩栩然)히 나비가 되니, 나비만을 인정하였지 어찌장주(莊周)를 알았겠으며,거거연(籧籧然)히장주가 된 것을..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...이 때로 만용이 되는 경우도 있다. 범띠와 화합하는 띠는 말띠·개띠이며, 불화하는 띠는 잔나비띠이다.  범띠는 12띠 중 세 번째의 띠이다. 인년생을 가리킨다. 시는 오전 3시부터 오..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...아이의 출생을 암시하거나 그 아이의 미래 성격과 운명을 나타내는 꿈이다. 용, 호랑이, 나비, 꽃 등이 등장하는 꿈이 대표적인 예로 꼽힌다. 2. 길몽과 흉몽 길몽(吉夢): 성공과..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "상어",
+      "keyword_en": "shark",
+      "category": "동물",
+      "frequency": {
+        "wikipedia": 4,
+        "dreamscrape": 47
+      },
+      "total_frequency": 51,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...\"대부분의 면에서 엄니는 가장 큰 돼지의 엄니와 비슷하지만, 더 가늘고 뒤틀려 있으며, 상어 이빨처럼 마모되지 않은 끝을 가지고 있다.\"라고 언급되어 있다. 클라우디우스 아일리아누스..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'shark' → 한국어 '상어'] DreamScrape에서 47회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "악마",
+      "keyword_en": "demon",
+      "category": "인물",
+      "frequency": {
+        "wikipedia": 4,
+        "dreamscrape": 13,
+        "gutenberg": 32
+      },
+      "total_frequency": 49,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...리-루시드 드림) 잠재의식 유체이탈 아스트랄 프로젝션 가위눌림 꿈일기 꿈 논쟁 데카르트의 악마(en:Evil demon, Descartes' demon) 나비의 꿈(호접지몽) 장자 (..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'demon' → 한국어 '악마'] DreamScrape에서 13회 출현"
+        },
+        {
+          "source": "gutenberg",
+          "excerpt": "[jung] ...ous to be the source of the dream.  as the old belief teaches, the deity or the demon speaks in symbolic speech to the sleeper, and the dream interpreter has the rid..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "왕관",
+      "keyword_en": "crown",
+      "category": "사물/장소",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 1,
+        "dreamscrape": 16,
+        "gutenberg": 30
+      },
+      "total_frequency": 48,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...몽을 청하자, 말하기를 “복두를 벗은 것은 위에 앉을 사람이 없음이요, 흰 갓을 쓴 것은 왕관을 쓸 징조이며, 가야금 을 든 것은 12대 자손이 대를 이을 징조이고, 천관정(天官井)에..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...도시 성벽에 걸렸다. 용은 중세 문장학에서 두드러진다. 우서 펜드래건은 왕실 문장에 붉은 왕관을 쓴 두 마리의 황금 용이 등을 맞대고 서 있는 것으로 유명하다. 원래 문장학의 용은 다..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'crown' → 한국어 '왕관'] DreamScrape에서 16회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "행운",
+      "keyword_en": "fortune",
+      "category": "개념",
+      "frequency": {
+        "encykorea": 3,
+        "wikipedia": 5,
+        "dreamscrape": 16,
+        "gutenberg": 15
+      },
+      "total_frequency": 39,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": ".... 매년 범띠 생은 다음과 같은 운세 속에서 산다. ① 쥐띠 해 : 범띠 생에게는 그다지 행운의 해가 아니다. 사업이 힘들고 심한 자금부족을 느낄 것이다. 신중과 끈기의 자세를 견지한..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "..., 꽃 등이 등장하는 꿈이 대표적인 예로 꼽힌다. 2. 길몽과 흉몽 길몽(吉夢): 성공과 행운을 암시하는 긍정적인 꿈. 예를 들어, 돼지, 금, 큰 물 등이 등장하는 꿈이 포함된다...."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'fortune' → 한국어 '행운'] DreamScrape에서 16회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "벌레",
+      "keyword_en": "insect",
+      "category": "동물",
+      "frequency": {
+        "sillok": 1,
+        "wikipedia": 4,
+        "dreamscrape": 29
+      },
+      "total_frequency": 34,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...·근신·내신(內臣) 등을 보내어 살펴보게 하였는데, 구릉(舊陵)의 구덩이에 물이 스며들고 벌레와 뱀의 자취가 있었으며, 또 더러 나무와 돌을 뒤섞어 쌓은 것도 있었다. 왕이 뭇 신하들..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...고 있으며, 다른 증거들은 이들이 밀접하게 관련되어 있음을 보여준다. 해면동물 외에 털납작벌레도 대칭이 없으며 종종 원생생물과 다세포 동물 사이의 \"잃어버린 고리\"로 간주되었다. 털납..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'insect' → 한국어 '벌레'] DreamScrape에서 29회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "야기",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 27
+      },
+      "total_frequency": 27,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "신인",
+      "keyword_en": "",
+      "category": "인물",
+      "frequency": {
+        "sillok": 16,
+        "encykorea": 7,
+        "wikipedia": 3
+      },
+      "total_frequency": 26,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "임금이 잠저(潛邸)에 있을 때, 꿈에 신인(神人)이 금자[金尺]를 가지고 하늘에서 내려와 주면서 말하기를, \"시중(侍中)경복흥(慶復..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...자서 꾸게 마련이다. 그러나 두 사람이 만나는 꿈을 동시에 꿀 수도 있다. 조선 중기의 명신인 이산해(李山海) 의 탄생담은 이와 같은 양인동몽(兩人同夢)의 이야기이다. 이산해의 아버지..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...다에 금속 거울을 던졌다. 일본 불교도 용을 불법에 종속시켜 용을 받아들였다. 일본 불교 신인 벤텐과 관음은 종종 용의 등에 앉거나 서 있는 모습으로 묘사된다. 여러 일본 선인(\"불사..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "원형",
+      "keyword_en": "archetype",
+      "category": "개념",
+      "frequency": {
+        "sillok": 2,
+        "encykorea": 4,
+        "wikipedia": 19
+      },
+      "total_frequency": 25,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...득하였는데, 이언경은 꿈을 바쳐 축하하면서 조금도 부끄러운 줄을 몰랐다.】사신은 논한다.윤원형의 권세가 이미 상을 핍박할 정도가 되어 상이 그에게 염증을 내어,이양의 지위를 높임으로써..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...무덤방 위에 놓인 덮개돌은 지상에 드러나 있다. 덮개돌의 평면 형태는 대부분 장방형과 타원형이며, 측면 형태는 판상형, 장타원형, 장방형, 구형 등 다양하다. 탁자식 고인돌의 덮개돌..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...의 태몽 삼국사기나 삼국유사와 같은 고대 역사서에 기록된 건국 신화와 영웅 설화는 태몽의 원형을 잘 보여준다. 삼국사기 김유신 열전에 따르면, 김유신의 아버지 김서현이 두 개의 별이..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "생각지",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 25
+      },
+      "total_frequency": 25,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "생각하지",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 25
+      },
+      "total_frequency": 25,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "조상",
+      "keyword_en": "",
+      "category": "인물",
+      "frequency": {
+        "sillok": 9,
+        "encykorea": 5,
+        "wikipedia": 10
+      },
+      "total_frequency": 24,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...歌謠)에 이르기를,\"백성을 교화하여 풍속을 이룸은 효도하는 덕(德)보다 더한 것이 없고, 조상[祖]을 높이고 종실[宗]을 공경함은 제사하는 예(禮)보다 중한 것이 없다네. 크게 성대한..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...유전체 증거에 의하면 체구가 비교적 작은, 지금은 멸종된 아시아 늑대 중 한 계통이 개의 조상이라는 주장이 정설로 받아들여지고 있다. 개의 가축화 시기와 장소, 유래가 된 늑대의 종류..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...음은 한국에서 전통적으로 알려진 꿈풀이의 예이다. 과학적인 근거는 없지만 돼지꿈을 꾸거나 조상꿈을 꾸고서 복권을 산다거나 하는 일은 현대에도 일어나고 있다.  높은 곳에서 떨어지는 꿈..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "꾸고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 20
+      },
+      "total_frequency": 20,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "깨고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 18
+      },
+      "total_frequency": 18,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "징조",
+      "keyword_en": "omen",
+      "category": "개념",
+      "frequency": {
+        "sillok": 11,
+        "encykorea": 2,
+        "wikipedia": 2,
+        "dreamscrape": 2,
+        "gutenberg": 1
+      },
+      "total_frequency": 18,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...)이가【금상(今上)의 아이 때의 휘(諱).】해 바퀴 가운데에 앉아 있었으니, 이것이 무슨 징조인가?\" 하니, 정사파가 판단하기를, \"공(公)이 마땅히 왕이 되어서 항상 이 아기를 안아..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": ".... 물은 만물의 근원인 생명수이고 쌀은 만인을 먹이는 것으로 이 둘을 열면 큰 무당이 될 징조로 본다. 이 밖에 부채 · 방울을 숨겨놓고 격렬한 무악을 울려 강신자가 신들린 상태에서..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...모, 형제자매, 지인 등 태아와 가까운 관계의 사람이 꾸게 된다. 태몽은 잉태를 예지하는 징조로 받아들여질 뿐만 아니라, 태어날 아이의 성별, 수명, 운명, 성격, 재능, 나아가 장래..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "예언",
+      "keyword_en": "prophecy",
+      "category": "개념",
+      "frequency": {
+        "sillok": 1,
+        "encykorea": 2,
+        "wikipedia": 4,
+        "dreamscrape": 2,
+        "gutenberg": 9
+      },
+      "total_frequency": 18,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": ".... 놀라고 두려워하지 않는 자 없었네. 금척(金夬)의 꿈은 적중하고 경사는 보록(寶籙)의 예언과 맞았네. 신무(神武)하고 관대하고 어지시어 천운에 순응하여 나라여셨네.\" 하고영녕전(永..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...깬 뒤에 꿈 이야기를 주흘옹에게 해주었다는 내용도 기록되어 있다. ｢주흘옹몽기｣는 꿈의 예언적 영험을 중시한 이규보의 몽기와는 달리 현실에서 겪은 바가 꿈으로 나타났다고 한 점이 특..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...이사야 27장 1절에서는 레비아탄에 대한 야훼의 파괴가 임박한 우주 질서 개편의 일부로 예언된다.  욥기 41장 1절부터 34절까지는 레비아탄에 대한 자세한 묘사를 담고 있는데, 레..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "자각몽",
+      "keyword_en": "lucid dream",
+      "category": "개념",
+      "frequency": {
+        "wikipedia": 7,
+        "dreamscrape": 11
+      },
+      "total_frequency": 18,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...로 이들이 꿈이라는 것을 의식하며, 꿈에서의 상황을 임의로 바꿀 수 있기도 한다. 이를 '자각몽', 또는 '루시드 드림'이라 한다. 때로는 꿈을 꾸었을 때 일어난 일이 우연히 현실에서..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'lucid dream' → 한국어 '자각몽'] DreamScrape에서 11회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "꾸었는데",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 14
+      },
+      "total_frequency": 14,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "성인",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 13
+      },
+      "total_frequency": 13,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "무지개",
+      "keyword_en": "",
+      "category": "자연",
+      "frequency": {
+        "sillok": 8,
+        "wikipedia": 5
+      },
+      "total_frequency": 13,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...培養)시켜 한없이 경사가 나도록 하여야 할 것인데, 도리어 방탕하고 사특한 폐습(弊習)이 무지개 서듯이 몰래 젖어들게 하시니 되겠습니까? 더구나 경박이나 기·빈의 사이에서성탕(成湯)과문..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...있다고 주장한다. 이 경우, 사건은 강우량과 가뭄을 지배하는 자연적인 메커니즘이며, 특히 무지개 현상에 주목한다.   이집트  이집트 신화에서 아펩 또는 아포피스는 이집트의 저승인 두아..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "불운",
+      "keyword_en": "misfortune",
+      "category": "개념",
+      "frequency": {
+        "encykorea": 2,
+        "wikipedia": 1,
+        "dreamscrape": 2,
+        "gutenberg": 8
+      },
+      "total_frequency": 13,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...한 투자를 하게 될 지도 모른다. 사랑하는 사람과 헤어진다든지 동업관계가 깨진다든지 하는 불운도 예측된다. 또 사태가 그에게 유리하게 변화된다 할지라도 그 변화에 적응하기가 쉽지 않을..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...를 타고 나선 것에서 유래했다고 전해진다. 그러나 대부분의 역사가들은 이 풍습이 실제로는 불운을 막기 위한 의식으로 훨씬 이전에 시작되었다는 데 동의한다. 한나라 시대부터 청나라 시대..."
+        },
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'misfortune' → 한국어 '불운'] DreamScrape에서 2회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "서리",
+      "keyword_en": "",
+      "category": "자연",
+      "frequency": {
+        "sillok": 6,
+        "encykorea": 3,
+        "wikipedia": 3
+      },
+      "total_frequency": 12,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...지역까지 떨치고 섬 오랑캐의 날뜀은 가을 바람에 의지할 곳 없는 것과 같이 될 것입니다.서리(黍離)의 노래가 장차 변하여 격양(擊壤)의 즐거움이 될 것이니어찌 거듭 고인(故人)을 위..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...영한 연주 전통을 이어오고 있다.  북을 칠 때는 북채, 또는 손을 이용해 북의 복판과 모서리, 북통을 두드린다. 양면으로 된 북면을 북채 1개로 한쪽 면, 혹은 양면을 치는 방법,..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...바위에 던져지면서 침식 효과를 나타낸다. 이는 절벽 아래를 침식하는 경향이 있으며, 이후 서리 작용과 같은 정상적인 풍화 과정이 뒤따라 더 많은 파괴를 일으킨다. 점차적으로 절벽 아래..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "해몽",
+      "keyword_en": "",
+      "category": "개념",
+      "frequency": {
+        "sillok": 2,
+        "encykorea": 2,
+        "wikipedia": 8
+      },
+      "total_frequency": 12,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...금강산에 가서 노는 중에 한 누른 옷을 입은 사람이 흐느끼며 크게 한숨 쉬는 것을 보고, 해몽(解夢)하여 시를 지어서 신원(伸冤)할 계책을 하려고 이런 거조(擧措)가 있었습니다.\" 하..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...夢遊說話) 등이 그러한 예이다. 또한, 꿈속의 일을 해석하여 현실의 일을 알아보기 위하여 해몽이나 몽점의 방법이 생기기도 하였다. 그 밖에 꿈속에서 겪은 일을 그림으로 그려 제시하기도..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "꿈풀이 또는 해몽(解夢)은 사람들이 꿈에서 본 장면이나 상징물을 해석하여 그 의미를 이해하고자 하는 과정이..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "꾸니",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 10
+      },
+      "total_frequency": 10,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "태몽",
+      "keyword_en": "",
+      "category": "개념",
+      "frequency": {
+        "sillok": 2,
+        "encykorea": 1,
+        "wikipedia": 7
+      },
+      "total_frequency": 10,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...을 얻도록 하소서. 그리고소나무가 무성한 듯 대숲이 우거진 듯한 궁실은 요즘웅비(熊羆)의 태몽이 있으니 후한 녹봉의 나머지를 떼어내어 해마다 조금씩 축조하여도 예를 차리기에 충족합니다..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...겠다고 하였다는 내용이다. 무속신화인 ｢ 제석본풀이 ｣나 ｢ 바리공주 ｣에서도 이와 같은 태몽 과 그 해몽에 관한 내용이 나타나고 있다. 또한, 고전 소설 의 주인공들은 대부분 태몽을..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...임신한 여성이나 그 주변의 사람들이 용 꿈이나 과일 꿈, 기타 의미심장한 꿈을 꾸면 이는 태몽이다. 누군가 혹은 어떤 일이 쫓기는 꿈을 꾸면 하는 일에 실패하거나, 심한 좌절감을 느끼..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "떨어지는",
+      "keyword_en": "",
+      "category": "신체/행동",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 9
+      },
+      "total_frequency": 10,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...액을 막으려고 문 위에 걸어두는 쑥 을 보았으며, 다른 한 사람은 바람 이 불어 꽃 이 떨어지는 꿈을 꾸었다. 세 사람이 점몽자(占夢者)에게 갔으나 점몽자는 집에 없고 그 아들 이 홀로..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...꾸거나 조상꿈을 꾸고서 복권을 산다거나 하는 일은 현대에도 일어나고 있다.  높은 곳에서 떨어지는 꿈은 키가 클 꿈이다. 꿈에서 똥을 밟으면 운수가 좋다 돼지꿈을 꾸면 재수가 좋다. 자신..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "꾸었다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 9
+      },
+      "total_frequency": 9,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "이슬",
+      "keyword_en": "",
+      "category": "자연",
+      "frequency": {
+        "sillok": 1,
+        "encykorea": 1,
+        "wikipedia": 7
+      },
+      "total_frequency": 9,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...다 꿈에도 놀라니 이제라도 땅에 들어가는 것이 참으로 바라는 바이다. 덧없는 인생은 아침 이슬과 같은 것이어서 부귀와 득실도 오히려 따질 것이 못되는데, 더구나 호라는 것은 무엇인지..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...는 볕에 말린다. (2) 씨앗기와 솜타기 : 씨아틀로 목화의 씨를 뺀 다음, 이른 아침에 이슬을 맞힌 뒤 솜활로 솜타기를 한다. 오른손으로는 솜활을 잡고, 왼손으로는 쥘손의 손을 잡아..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...해 사육되었지만, 가죽은 방패, 뼈는 도구와 무기, 털은 솔을 만드는 데 쓰이기도 했다. 이슬람과 유대교 같은 종교에서는 돼지를 부정한 짐승으로 보아 금기시하여 돼지고기를 식용하지 않..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "에서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 9
+      },
+      "total_frequency": 9,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "어떤",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 8
+      },
+      "total_frequency": 8,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "치아",
+      "keyword_en": "",
+      "category": "신체/행동",
+      "frequency": {
+        "wikipedia": 8
+      },
+      "total_frequency": 8,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...닿아 있는 정도였다. 두개골이 커지면서 뇌도 커져 지능지수 역시 높아진 것으로 추정된다. 치아구조로 보아 나뭇잎을 따먹기에 적당한 형태였다.  3개 중 2개의 발가락이 퇴화된 메리키프..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "길몽",
+      "keyword_en": "",
+      "category": "개념",
+      "frequency": {
+        "sillok": 3,
+        "encykorea": 1,
+        "wikipedia": 3
+      },
+      "total_frequency": 7,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...붙게 되었다.’ 하면서, 이에 금자를 주었던 것입니다. 하늘의 살피심이 심히 밝으셔서, 길몽(吉夢)이 금자에 맞으셨습니다. 깨끗한 사람은 늙었고 강직한 사람은 고지식하니, 덕망이 있..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...점치는 사례가 있었음을 볼 수 있다. 또한, 해몽자에 따라 같은 꿈이 흉몽으로도 풀이되고 길몽으로도 해석될 수 있음을 알 수 있다. 이와 유사한 이야기가 권근(權近) 의 『용재총화(慵..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...희의 언니 보희가 어느 날 자신의 오줌으로 서라벌이 잠기는 꿈을 꾸었는데, 문희는 이것이 길몽임을 알고 보희에게서 그 꿈을 비단치마를 주고 샀다고 한다. 그 후에 문희는 무열왕 김춘추..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "보여",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 7
+      },
+      "total_frequency": 7,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "와서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 7
+      },
+      "total_frequency": 7,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "듣지",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 7
+      },
+      "total_frequency": 7,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "점복",
+      "keyword_en": "",
+      "category": "개념",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 6
+      },
+      "total_frequency": 7,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...지방에도 산발적으로 분포되어 있다. 이 명두형은 죽은 아이의 영이 강신되어 이 영에 의한 점복을 전문으로 하는 점쟁이로, 몸에 실린 죽은 아이의 영을 자기집의 신단에 모시고 이 사령을..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "점복(占卜, 영어: divination)은 미래의 일이나 감추어진 일을 알기 위해 점을 치는..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "예지몽",
+      "keyword_en": "",
+      "category": "개념",
+      "frequency": {
+        "wikipedia": 7
+      },
+      "total_frequency": 7,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...때로는 꿈을 꾸었을 때 일어난 일이 우연히 현실에서 반복되는 경우가 있는데, 이 꿈을 '예지몽'이라고 한다. 일반적으로 사람만이 꿈을 꾼다고 알려졌으나 개나 고양이 등의 동물들도 수면..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "신령",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 6
+      },
+      "total_frequency": 6,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "처음",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 5
+      },
+      "total_frequency": 5,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "주공",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 5
+      },
+      "total_frequency": 5,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "봉황",
+      "keyword_en": "",
+      "category": "동물",
+      "frequency": {
+        "sillok": 3,
+        "encykorea": 2
+      },
+      "total_frequency": 5,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...이미 정결하고서직(黍稷)도 풍성하도다.소소(簫韶)의 음악을 번갈아 연주하니,짐승들 춤추고 봉황도 날아드네.조고(祖考)께서 흠향하시고큰 복을 내리셨도다.빛나는 일이 완성됨을 아뢰니천심(..."
+        },
+        {
+          "source": "encykorea",
+          "excerpt": "...의 글솜씨로 처가 식구들을 놀라게 하는 내용의 소화(笑話). 민속·인류 개념 기린 용 · 봉황 · 거북이와 더불어 사령이라 불려온 상상의 동물. 현대문학 개념 꿈 사람이 잠자는 동안에..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "어진",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 5
+      },
+      "total_frequency": 5,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "꾸고서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 5
+      },
+      "total_frequency": 5,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "번이나",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 5
+      },
+      "total_frequency": 5,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "깨어난",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 5
+      },
+      "total_frequency": 5,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "안개",
+      "keyword_en": "",
+      "category": "자연",
+      "frequency": {
+        "sillok": 2,
+        "wikipedia": 2
+      },
+      "total_frequency": 4,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...타나서 간절히 청하기를, \"공은 어찌 내 말을 생각하지 않습니까?\"  가서 보니, 구름과 안개가 어두컴컴한데, 백룡과 흑룡이 한창 못 가운데서 싸우고 있었다.도조가 흑룡을 쏘니, 화살..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...다시 바다로 돌아간다. 비가 거의 오지 않는 아타카마 사막에서도 카만차카라고 알려진 짙은 안개 구름이 바다에서 불어와 식물 생명을 유지시킨다. 중앙 아시아 및 기타 넓은 육지에는 바다..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "꾸면서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "깨어",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "달리는",
+      "keyword_en": "",
+      "category": "신체/행동",
+      "frequency": {
+        "sillok": 1,
+        "wikipedia": 3
+      },
+      "total_frequency": 4,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...약해져서 백약이 무효였습니다. 따라서 살 수 있는 소망은 만에 한둘도 없습니다. 병고에 시달리는 가운데 다시 다른 생각은 없고 본직(本職)이 해면되지 않는 것에만 신경이 쓰입니다. 신의..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...캐나다 유콘 준주의 화이트호스에서 미국 알래스카주 페어뱅크스까지의 1,600 km 거리를 달리는 눈썰매 경주가 해마다 열리고 있다. 눈썰매를 끄는 견종으로는 시베리안허스키가 대표적이다...."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "따라",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "도생및임천왕",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "점지해주고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "근거",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "깜짝깜짝",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "악귀",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "하기",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "자성",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 4
+      },
+      "total_frequency": 4,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "흑룡",
+      "keyword_en": "",
+      "category": "동물",
+      "frequency": {
+        "sillok": 2,
+        "wikipedia": 1
+      },
+      "total_frequency": 3,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "...조의 꿈에 어느 사람이 말하기를, \"나는 백룡(白龍)입니다. 지금 모처(某處)에 있는데, 흑룡(黑龍)이 나의 거처를 빼앗으려고 하니, 공(公)은 구원해 주십시오.\" 하였다.도조가 꿈을..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...았을 때 삽으로 그를 때려 꼬리 일부를 잘라냈다. 리는 천장을 뚫고 날아가 중국 북동부의 흑룡강으로 가서 그 강의 신이 되었다. 중국 음력으로 그의 어머니의 사망 기념일에는 노인 리가..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "나타나",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "상제",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "과연",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "가탁하여",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "조광조",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "다시는주공",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "소현",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "나타난",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "꾸거나",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "영안",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "흉몽",
+      "keyword_en": "",
+      "category": "개념",
+      "frequency": {
+        "encykorea": 1,
+        "wikipedia": 2
+      },
+      "total_frequency": 3,
+      "source_excerpts": [
+        {
+          "source": "encykorea",
+          "excerpt": "...몽을 통하여 앞일을 점치는 사례가 있었음을 볼 수 있다. 또한, 해몽자에 따라 같은 꿈이 흉몽으로도 풀이되고 길몽으로도 해석될 수 있음을 알 수 있다. 이와 유사한 이야기가 권근(權近..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...꿈이다. 용, 호랑이, 나비, 꽃 등이 등장하는 꿈이 대표적인 예로 꼽힌다. 2. 길몽과 흉몽 길몽(吉夢): 성공과 행운을 암시하는 긍정적인 꿈. 예를 들어, 돼지, 금, 큰 물 등이..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "까마귀",
+      "keyword_en": "",
+      "category": "동물",
+      "frequency": {
+        "wikipedia": 3
+      },
+      "total_frequency": 3,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...고리니치의 불에 죽었다. 그러던 어느 날, 모스크바 궁전 경비병이었던 이반 차레비치는 두 까마귀가 공주에 대해 이야기하는 것을 우연히 들었다. 그는 차르에게 가서 마법 검을 받고 성으로..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "백룡",
+      "keyword_en": "",
+      "category": "동물",
+      "frequency": {
+        "sillok": 1,
+        "wikipedia": 1
+      },
+      "total_frequency": 2,
+      "source_excerpts": [
+        {
+          "source": "sillok",
+          "excerpt": "도조의 꿈에 어느 사람이 말하기를, \"나는 백룡(白龍)입니다. 지금 모처(某處)에 있는데, 흑룡(黑龍)이 나의 거처를 빼앗으려고 하니,..."
+        },
+        {
+          "source": "wikipedia",
+          "excerpt": "...용이 잠들어 있는 연못이 있다고 알려준다. 보티건은 연못의 물을 빼라고 명령했고, 적룡과 백룡이 드러나자마자 싸움을 시작했다. 멀린은 백룡이 적룡을 이겨 영국이 웨일스를 정복할 것을..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "모후",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "얻어서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "있었던",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "노인",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "보고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "천인",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "었다고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "거짓",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "성종대왕께서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "꾸었다고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "깨어서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "자주",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "사람",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "상인",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "가위눌린",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "전파하여",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "본뜨지",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "말하",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "어찌",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "이렇게",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "지나지",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "이야기",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "선왕",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "뵈었는데",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "라고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "나타나서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "기록한",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "겨우",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "꾸었고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "어찌하여",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "실상",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "시달리지",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "나타나기",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "나타났다고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "양득중",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "용문",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "었다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "이상한",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "대한",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "잉어",
+      "keyword_en": "",
+      "category": "동물",
+      "frequency": {
+        "wikipedia": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": [
+        {
+          "source": "wikipedia",
+          "excerpt": "...현대에는 상징물의 크기, 힘, 아름다움 등으로 구분하는 경향이 있다. (예: 크고 힘찬 잉어 = 아들, 예쁘고 화려한 금붕어 = 딸)   문화적·사회적 기능   1. 태교의 시작 태..."
+        }
+      ]
+    },
+    {
+      "keyword_ko": "아니마",
+      "keyword_en": "anima",
+      "category": "기타",
+      "frequency": {
+        "dreamscrape": 2
+      },
+      "total_frequency": 2,
+      "source_excerpts": [
+        {
+          "source": "dreamscrape",
+          "excerpt": "[영어 'anima' → 한국어 '아니마'] DreamScrape에서 2회 출현"
+        }
+      ]
+    },
+    {
+      "keyword_ko": "승복",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "어느",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "합하여",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "지었는데",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "조준",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "들어온다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "이르러",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "중국",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "벼슬",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "있었다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "여귀",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "하였다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "꾸었겠습니까",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "비록",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "점친",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "합한다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "대호군임상양",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "이르기",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "꾸면",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "나타나고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "태종",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "독실히",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "되풀이하",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "어떠한",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "수강전",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "약로",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "일이라고",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "상서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "어떠힌",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "가끔",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "부처",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "유탁",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "꾸었더니",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "부처님",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "천제",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "좋더니",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "오르",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "아니라",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "치다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "허허연",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "알게",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "깨달",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "있었겠습니까",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "바른",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "태조",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "흉하였어",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "하였습니다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "수양",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "사람이최소하",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "파하지",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "홍옥형",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "옥형",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "노승",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "깨고서축헌",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "기록하여",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "늙은이",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "말하였는데",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "상제께서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "노닐었습니다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "옳겠느냐",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "희미하니",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "깨서",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "같았습니다",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    },
+    {
+      "keyword_ko": "일만",
+      "keyword_en": "",
+      "category": "기타",
+      "frequency": {
+        "sillok": 1
+      },
+      "total_frequency": 1,
+      "source_excerpts": []
+    }
+  ]
+}
