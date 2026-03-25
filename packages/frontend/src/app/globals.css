@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: #0A0A0A;
+  --color-gold: #C8A96E;
+  --color-crimson: #8B1A1A;
+  --color-azure: #2C5F8A;
+  --color-hanji: #F0E6D3;
+  --color-earth: #6B5E4E;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--color-ink);
+  color: var(--color-hanji);
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* 단청 패턴 배경 */
+.pattern-danchung {
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(200, 169, 110, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 75% 75%, rgba(139, 26, 26, 0.05) 0%, transparent 50%);
+}
+
+/* 먹 번짐 효과 */
+.ink-blur {
+  filter: blur(40px);
+  opacity: 0.3;
+}
+
+/* 한지 텍스처 */
+.hanji-texture {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4' viewBox='0 0 4 4'%3E%3Cpath fill='%23C8A96E' fill-opacity='0.05' d='M1 3h1v1H1V3zm2-2h1v1H3V1z'%3E%3C/path%3E%3C/svg%3E");
+}
+
+/* 스크롤바 커스텀 */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 2px;
+}
+
+/* 선택 텍스트 */
+::selection {
+  background: rgba(200, 169, 110, 0.3);
+  color: var(--color-hanji);
+}
+
+/* 텍스트 기울임 방지 */
+.font-serif-kr {
+  font-family: 'Noto Serif KR', serif;
+}
+
+/* 글로우 효과 */
+.text-glow-gold {
+  text-shadow: 0 0 20px rgba(200, 169, 110, 0.5);
+}
+
+.text-glow-crimson {
+  text-shadow: 0 0 20px rgba(139, 26, 26, 0.5);
+}
+
+/* 금박 테두리 */
+.border-gold-glow {
+  border-color: rgba(200, 169, 110, 0.4);
+  box-shadow: 0 0 15px rgba(200, 169, 110, 0.1);
+}
+
+/* 결과 카드 배경 */
+.result-card-bg {
+  background: linear-gradient(135deg, rgba(200, 169, 110, 0.05) 0%, rgba(44, 95, 138, 0.05) 100%);
+  backdrop-filter: blur(10px);
+}
